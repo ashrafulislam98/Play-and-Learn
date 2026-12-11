@@ -1,0 +1,3443 @@
+{
+"en": [
+{
+"text": "0",
+"key": "0",
+"file": "adebca0ad8.mp3"
+},
+{
+"text": "1",
+"key": "1",
+"file": "5769b5f4af.mp3"
+},
+{
+"text": "2",
+"key": "2",
+"file": "427bc7539d.mp3"
+},
+{
+"text": "3",
+"key": "3",
+"file": "39b3a9b344.mp3"
+},
+{
+"text": "4",
+"key": "4",
+"file": "278ee00967.mp3"
+},
+{
+"text": "5",
+"key": "5",
+"file": "9c4c072390.mp3"
+},
+{
+"text": "6",
+"key": "6",
+"file": "d509529443.mp3"
+},
+{
+"text": "7",
+"key": "7",
+"file": "9e0c612ee0.mp3"
+},
+{
+"text": "8",
+"key": "8",
+"file": "b27aa34fe0.mp3"
+},
+{
+"text": "9",
+"key": "9",
+"file": "684a3c1d1c.mp3"
+},
+{
+"text": "10",
+"key": "10",
+"file": "19ce56fe46.mp3"
+},
+{
+"text": "11",
+"key": "11",
+"file": "51241d7c5a.mp3"
+},
+{
+"text": "12",
+"key": "12",
+"file": "cdae8326b8.mp3"
+},
+{
+"text": "13",
+"key": "13",
+"file": "8ab4ea5590.mp3"
+},
+{
+"text": "14",
+"key": "14",
+"file": "3fc6e3d022.mp3"
+},
+{
+"text": "15",
+"key": "15",
+"file": "f982595a5f.mp3"
+},
+{
+"text": "16",
+"key": "16",
+"file": "a5d01aa993.mp3"
+},
+{
+"text": "17",
+"key": "17",
+"file": "74010ae579.mp3"
+},
+{
+"text": "18",
+"key": "18",
+"file": "13dcfc0ee0.mp3"
+},
+{
+"text": "19",
+"key": "19",
+"file": "4917158da4.mp3"
+},
+{
+"text": "20",
+"key": "20",
+"file": "2f82398b8f.mp3"
+},
+{
+"text": "A",
+"key": "a",
+"file": "339c3b9bac.mp3"
+},
+{
+"text": "B",
+"key": "b",
+"file": "beba0f5c29.mp3"
+},
+{
+"text": "C",
+"key": "c",
+"file": "277fd76456.mp3"
+},
+{
+"text": "D",
+"key": "d",
+"file": "7a92f3d263.mp3"
+},
+{
+"text": "E",
+"key": "e",
+"file": "101b086a70.mp3"
+},
+{
+"text": "F",
+"key": "f",
+"file": "4d83876564.mp3"
+},
+{
+"text": "G",
+"key": "g",
+"file": "a4cd2ab840.mp3"
+},
+{
+"text": "H",
+"key": "h",
+"file": "fcce078dda.mp3"
+},
+{
+"text": "I",
+"key": "i",
+"file": "ed078a55e3.mp3"
+},
+{
+"text": "J",
+"key": "j",
+"file": "fded5be2d4.mp3"
+},
+{
+"text": "K",
+"key": "k",
+"file": "3b917a4976.mp3"
+},
+{
+"text": "L",
+"key": "l",
+"file": "953459b1a8.mp3"
+},
+{
+"text": "M",
+"key": "m",
+"file": "d4f00e7aff.mp3"
+},
+{
+"text": "N",
+"key": "n",
+"file": "c84c30af15.mp3"
+},
+{
+"text": "O",
+"key": "o",
+"file": "54debb2291.mp3"
+},
+{
+"text": "P",
+"key": "p",
+"file": "b18f95de77.mp3"
+},
+{
+"text": "Q",
+"key": "q",
+"file": "0efd710180.mp3"
+},
+{
+"text": "R",
+"key": "r",
+"file": "9b11292ea4.mp3"
+},
+{
+"text": "S",
+"key": "s",
+"file": "23d0465679.mp3"
+},
+{
+"text": "T",
+"key": "t",
+"file": "79a6468355.mp3"
+},
+{
+"text": "U",
+"key": "u",
+"file": "43145e3c6f.mp3"
+},
+{
+"text": "V",
+"key": "v",
+"file": "920f8f5815.mp3"
+},
+{
+"text": "W",
+"key": "w",
+"file": "90c941fbb5.mp3"
+},
+{
+"text": "X",
+"key": "x",
+"file": "ad980e05a8.mp3"
+},
+{
+"text": "Y",
+"key": "y",
+"file": "4a5039fca0.mp3"
+},
+{
+"text": "Z",
+"key": "z",
+"file": "5ce53ae6b7.mp3"
+},
+{
+"text": "Apple",
+"key": "apple",
+"file": "51f943ba88.mp3"
+},
+{
+"text": "A for Apple",
+"key": "a for apple",
+"file": "67b2ee33be.mp3"
+},
+{
+"text": "Ant",
+"key": "ant",
+"file": "5c0b80d0f7.mp3"
+},
+{
+"text": "A for Ant",
+"key": "a for ant",
+"file": "510f14044b.mp3"
+},
+{
+"text": "Airplane",
+"key": "airplane",
+"file": "13a7b8391d.mp3"
+},
+{
+"text": "A for Airplane",
+"key": "a for airplane",
+"file": "bc4c23d923.mp3"
+},
+{
+"text": "Ball",
+"key": "ball",
+"file": "c9f4039a73.mp3"
+},
+{
+"text": "B for Ball",
+"key": "b for ball",
+"file": "edb25708ee.mp3"
+},
+{
+"text": "Banana",
+"key": "banana",
+"file": "4327c597be.mp3"
+},
+{
+"text": "B for Banana",
+"key": "b for banana",
+"file": "501641c43e.mp3"
+},
+{
+"text": "Bear",
+"key": "bear",
+"file": "7bbb78a618.mp3"
+},
+{
+"text": "B for Bear",
+"key": "b for bear",
+"file": "954c455121.mp3"
+},
+{
+"text": "Butterfly",
+"key": "butterfly",
+"file": "ee8afe4c4c.mp3"
+},
+{
+"text": "B for Butterfly",
+"key": "b for butterfly",
+"file": "d56165fe7c.mp3"
+},
+{
+"text": "Cat",
+"key": "cat",
+"file": "c099823ad1.mp3"
+},
+{
+"text": "C for Cat",
+"key": "c for cat",
+"file": "ae85f432ff.mp3"
+},
+{
+"text": "Car",
+"key": "car",
+"file": "70da33e401.mp3"
+},
+{
+"text": "C for Car",
+"key": "c for car",
+"file": "731b2875d6.mp3"
+},
+{
+"text": "Carrot",
+"key": "carrot",
+"file": "318ea091a3.mp3"
+},
+{
+"text": "C for Carrot",
+"key": "c for carrot",
+"file": "e899f4a564.mp3"
+},
+{
+"text": "Cow",
+"key": "cow",
+"file": "7d73d500b2.mp3"
+},
+{
+"text": "C for Cow",
+"key": "c for cow",
+"file": "ffc3b95b5a.mp3"
+},
+{
+"text": "Dog",
+"key": "dog",
+"file": "2ab5fa20d2.mp3"
+},
+{
+"text": "D for Dog",
+"key": "d for dog",
+"file": "81b1e179d3.mp3"
+},
+{
+"text": "Duck",
+"key": "duck",
+"file": "67ad4e02f2.mp3"
+},
+{
+"text": "D for Duck",
+"key": "d for duck",
+"file": "2f9b90033b.mp3"
+},
+{
+"text": "Drum",
+"key": "drum",
+"file": "1f2efa03b2.mp3"
+},
+{
+"text": "D for Drum",
+"key": "d for drum",
+"file": "b12c7a6c39.mp3"
+},
+{
+"text": "Dolphin",
+"key": "dolphin",
+"file": "ba99b6ea2a.mp3"
+},
+{
+"text": "D for Dolphin",
+"key": "d for dolphin",
+"file": "eec011a357.mp3"
+},
+{
+"text": "Egg",
+"key": "egg",
+"file": "205fa6ada8.mp3"
+},
+{
+"text": "E for Egg",
+"key": "e for egg",
+"file": "b2b29a1aec.mp3"
+},
+{
+"text": "Elephant",
+"key": "elephant",
+"file": "4e72632eec.mp3"
+},
+{
+"text": "E for Elephant",
+"key": "e for elephant",
+"file": "5096fdd8ab.mp3"
+},
+{
+"text": "Eye",
+"key": "eye",
+"file": "7b3c18c797.mp3"
+},
+{
+"text": "E for Eye",
+"key": "e for eye",
+"file": "902957b7c7.mp3"
+},
+{
+"text": "Fish",
+"key": "fish",
+"file": "f487ce1af5.mp3"
+},
+{
+"text": "F for Fish",
+"key": "f for fish",
+"file": "2a7b5b84b5.mp3"
+},
+{
+"text": "Frog",
+"key": "frog",
+"file": "28ec12e337.mp3"
+},
+{
+"text": "F for Frog",
+"key": "f for frog",
+"file": "3c290e928b.mp3"
+},
+{
+"text": "Flower",
+"key": "flower",
+"file": "e4999ce1c9.mp3"
+},
+{
+"text": "F for Flower",
+"key": "f for flower",
+"file": "2d017180f6.mp3"
+},
+{
+"text": "Fire",
+"key": "fire",
+"file": "99bb179ceb.mp3"
+},
+{
+"text": "F for Fire",
+"key": "f for fire",
+"file": "7e27ca197a.mp3"
+},
+{
+"text": "Goat",
+"key": "goat",
+"file": "a6f268e9b5.mp3"
+},
+{
+"text": "G for Goat",
+"key": "g for goat",
+"file": "4b05495890.mp3"
+},
+{
+"text": "Grapes",
+"key": "grapes",
+"file": "040a5612af.mp3"
+},
+{
+"text": "G for Grapes",
+"key": "g for grapes",
+"file": "dbbfb9f128.mp3"
+},
+{
+"text": "Guitar",
+"key": "guitar",
+"file": "e6422e6c42.mp3"
+},
+{
+"text": "G for Guitar",
+"key": "g for guitar",
+"file": "eef21e2ee7.mp3"
+},
+{
+"text": "Giraffe",
+"key": "giraffe",
+"file": "191c8dd230.mp3"
+},
+{
+"text": "G for Giraffe",
+"key": "g for giraffe",
+"file": "a69b9abf72.mp3"
+},
+{
+"text": "Hat",
+"key": "hat",
+"file": "c6ef0f6ae0.mp3"
+},
+{
+"text": "H for Hat",
+"key": "h for hat",
+"file": "e56e8d6580.mp3"
+},
+{
+"text": "Horse",
+"key": "horse",
+"file": "cda01a297d.mp3"
+},
+{
+"text": "H for Horse",
+"key": "h for horse",
+"file": "f4baec31ab.mp3"
+},
+{
+"text": "House",
+"key": "house",
+"file": "0f9c56ea62.mp3"
+},
+{
+"text": "H for House",
+"key": "h for house",
+"file": "0c72498384.mp3"
+},
+{
+"text": "Heart",
+"key": "heart",
+"file": "5430bd4a1d.mp3"
+},
+{
+"text": "H for Heart",
+"key": "h for heart",
+"file": "59d39145b6.mp3"
+},
+{
+"text": "Ice cream",
+"key": "ice cream",
+"file": "a15c0c2035.mp3"
+},
+{
+"text": "I for Ice cream",
+"key": "i for ice cream",
+"file": "024985b440.mp3"
+},
+{
+"text": "Ice",
+"key": "ice",
+"file": "1194b16e5a.mp3"
+},
+{
+"text": "I for Ice",
+"key": "i for ice",
+"file": "392a121510.mp3"
+},
+{
+"text": "Juice",
+"key": "juice",
+"file": "30fce5f4cf.mp3"
+},
+{
+"text": "J for Juice",
+"key": "j for juice",
+"file": "2d00b3230a.mp3"
+},
+{
+"text": "Joker",
+"key": "joker",
+"file": "7a5c978ff0.mp3"
+},
+{
+"text": "J for Joker",
+"key": "j for joker",
+"file": "700d22c60b.mp3"
+},
+{
+"text": "Kite",
+"key": "kite",
+"file": "9c816bc2a8.mp3"
+},
+{
+"text": "K for Kite",
+"key": "k for kite",
+"file": "662ac29e88.mp3"
+},
+{
+"text": "Key",
+"key": "key",
+"file": "d7bc2994fd.mp3"
+},
+{
+"text": "K for Key",
+"key": "k for key",
+"file": "41e786fd90.mp3"
+},
+{
+"text": "Kangaroo",
+"key": "kangaroo",
+"file": "6c6b67d9b9.mp3"
+},
+{
+"text": "K for Kangaroo",
+"key": "k for kangaroo",
+"file": "0c2fc46c0d.mp3"
+},
+{
+"text": "Lion",
+"key": "lion",
+"file": "04be35d9e3.mp3"
+},
+{
+"text": "L for Lion",
+"key": "l for lion",
+"file": "3b30d1ff56.mp3"
+},
+{
+"text": "Lemon",
+"key": "lemon",
+"file": "ea4fd8a41f.mp3"
+},
+{
+"text": "L for Lemon",
+"key": "l for lemon",
+"file": "5533231366.mp3"
+},
+{
+"text": "Leaf",
+"key": "leaf",
+"file": "1b92b95b8b.mp3"
+},
+{
+"text": "L for Leaf",
+"key": "l for leaf",
+"file": "d97093f87f.mp3"
+},
+{
+"text": "Lizard",
+"key": "lizard",
+"file": "3d9a3466ff.mp3"
+},
+{
+"text": "L for Lizard",
+"key": "l for lizard",
+"file": "bbc6cbabe6.mp3"
+},
+{
+"text": "Monkey",
+"key": "monkey",
+"file": "1c7993fa3f.mp3"
+},
+{
+"text": "M for Monkey",
+"key": "m for monkey",
+"file": "a6d2f3902e.mp3"
+},
+{
+"text": "Moon",
+"key": "moon",
+"file": "01c50d0194.mp3"
+},
+{
+"text": "M for Moon",
+"key": "m for moon",
+"file": "2b561cfa9a.mp3"
+},
+{
+"text": "Mouse",
+"key": "mouse",
+"file": "f7a91f3a8f.mp3"
+},
+{
+"text": "M for Mouse",
+"key": "m for mouse",
+"file": "23a94f1e2f.mp3"
+},
+{
+"text": "Mango",
+"key": "mango",
+"file": "bc357a1321.mp3"
+},
+{
+"text": "M for Mango",
+"key": "m for mango",
+"file": "73bacb0505.mp3"
+},
+{
+"text": "Nose",
+"key": "nose",
+"file": "a73fc456ff.mp3"
+},
+{
+"text": "N for Nose",
+"key": "n for nose",
+"file": "fecaa2118e.mp3"
+},
+{
+"text": "Nuts",
+"key": "nuts",
+"file": "95e39cd9ac.mp3"
+},
+{
+"text": "N for Nuts",
+"key": "n for nuts",
+"file": "1450be8502.mp3"
+},
+{
+"text": "Newspaper",
+"key": "newspaper",
+"file": "398f66def8.mp3"
+},
+{
+"text": "N for Newspaper",
+"key": "n for newspaper",
+"file": "e803a2708a.mp3"
+},
+{
+"text": "Orange",
+"key": "orange",
+"file": "1a30d9b53c.mp3"
+},
+{
+"text": "O for Orange",
+"key": "o for orange",
+"file": "05148e1053.mp3"
+},
+{
+"text": "Octopus",
+"key": "octopus",
+"file": "45926090e2.mp3"
+},
+{
+"text": "O for Octopus",
+"key": "o for octopus",
+"file": "be6a07d8f3.mp3"
+},
+{
+"text": "Owl",
+"key": "owl",
+"file": "d1172c2a13.mp3"
+},
+{
+"text": "O for Owl",
+"key": "o for owl",
+"file": "b501b0b2da.mp3"
+},
+{
+"text": "Onion",
+"key": "onion",
+"file": "01a51c789f.mp3"
+},
+{
+"text": "O for Onion",
+"key": "o for onion",
+"file": "b1c31137bc.mp3"
+},
+{
+"text": "Penguin",
+"key": "penguin",
+"file": "5cdd497342.mp3"
+},
+{
+"text": "P for Penguin",
+"key": "p for penguin",
+"file": "9f45872df5.mp3"
+},
+{
+"text": "Pineapple",
+"key": "pineapple",
+"file": "ad25c433fb.mp3"
+},
+{
+"text": "P for Pineapple",
+"key": "p for pineapple",
+"file": "0a55ae861f.mp3"
+},
+{
+"text": "Pig",
+"key": "pig",
+"file": "dbc1088e99.mp3"
+},
+{
+"text": "P for Pig",
+"key": "p for pig",
+"file": "d0ce6b61ce.mp3"
+},
+{
+"text": "Pizza",
+"key": "pizza",
+"file": "9786db3ce7.mp3"
+},
+{
+"text": "P for Pizza",
+"key": "p for pizza",
+"file": "2bc185b13b.mp3"
+},
+{
+"text": "Question",
+"key": "question",
+"file": "2ccb6919ec.mp3"
+},
+{
+"text": "Q for Question",
+"key": "q for question",
+"file": "8380364239.mp3"
+},
+{
+"text": "Rainbow",
+"key": "rainbow",
+"file": "8e6d88ece5.mp3"
+},
+{
+"text": "R for Rainbow",
+"key": "r for rainbow",
+"file": "49bd1aa810.mp3"
+},
+{
+"text": "Rabbit",
+"key": "rabbit",
+"file": "815b2c872b.mp3"
+},
+{
+"text": "R for Rabbit",
+"key": "r for rabbit",
+"file": "42c0d471a9.mp3"
+},
+{
+"text": "Rocket",
+"key": "rocket",
+"file": "f93ff2ec4b.mp3"
+},
+{
+"text": "R for Rocket",
+"key": "r for rocket",
+"file": "28cbde3e06.mp3"
+},
+{
+"text": "Rose",
+"key": "rose",
+"file": "27cc4980d9.mp3"
+},
+{
+"text": "R for Rose",
+"key": "r for rose",
+"file": "64aa29a6a5.mp3"
+},
+{
+"text": "Sun",
+"key": "sun",
+"file": "6d19ececf6.mp3"
+},
+{
+"text": "S for Sun",
+"key": "s for sun",
+"file": "5f2316d5eb.mp3"
+},
+{
+"text": "Snake",
+"key": "snake",
+"file": "65eb126be9.mp3"
+},
+{
+"text": "S for Snake",
+"key": "s for snake",
+"file": "3dc136fd13.mp3"
+},
+{
+"text": "Star",
+"key": "star",
+"file": "d70bb71389.mp3"
+},
+{
+"text": "S for Star",
+"key": "s for star",
+"file": "765986abca.mp3"
+},
+{
+"text": "Strawberry",
+"key": "strawberry",
+"file": "f73135a921.mp3"
+},
+{
+"text": "S for Strawberry",
+"key": "s for strawberry",
+"file": "bb838bcd38.mp3"
+},
+{
+"text": "Turtle",
+"key": "turtle",
+"file": "f5c5be9d67.mp3"
+},
+{
+"text": "T for Turtle",
+"key": "t for turtle",
+"file": "78f2df4017.mp3"
+},
+{
+"text": "Tree",
+"key": "tree",
+"file": "0e75869036.mp3"
+},
+{
+"text": "T for Tree",
+"key": "t for tree",
+"file": "5aa7564105.mp3"
+},
+{
+"text": "Tomato",
+"key": "tomato",
+"file": "965f75a63c.mp3"
+},
+{
+"text": "T for Tomato",
+"key": "t for tomato",
+"file": "55895288b8.mp3"
+},
+{
+"text": "Tiger",
+"key": "tiger",
+"file": "427786ab5d.mp3"
+},
+{
+"text": "T for Tiger",
+"key": "t for tiger",
+"file": "2af0bdea83.mp3"
+},
+{
+"text": "Umbrella",
+"key": "umbrella",
+"file": "6a07111ea5.mp3"
+},
+{
+"text": "U for Umbrella",
+"key": "u for umbrella",
+"file": "0fd111d7f8.mp3"
+},
+{
+"text": "Unicorn",
+"key": "unicorn",
+"file": "959c1f3e2f.mp3"
+},
+{
+"text": "U for Unicorn",
+"key": "u for unicorn",
+"file": "96f65a430d.mp3"
+},
+{
+"text": "Violin",
+"key": "violin",
+"file": "3cb681512f.mp3"
+},
+{
+"text": "V for Violin",
+"key": "v for violin",
+"file": "fb73b939db.mp3"
+},
+{
+"text": "Van",
+"key": "van",
+"file": "5f87fc9ee7.mp3"
+},
+{
+"text": "V for Van",
+"key": "v for van",
+"file": "00524b6d1d.mp3"
+},
+{
+"text": "Volcano",
+"key": "volcano",
+"file": "19a78e113a.mp3"
+},
+{
+"text": "V for Volcano",
+"key": "v for volcano",
+"file": "5c581d89f3.mp3"
+},
+{
+"text": "Whale",
+"key": "whale",
+"file": "7021b6108a.mp3"
+},
+{
+"text": "W for Whale",
+"key": "w for whale",
+"file": "82e162c389.mp3"
+},
+{
+"text": "Watermelon",
+"key": "watermelon",
+"file": "9afb9b7ca2.mp3"
+},
+{
+"text": "W for Watermelon",
+"key": "w for watermelon",
+"file": "02c21aa16a.mp3"
+},
+{
+"text": "Watch",
+"key": "watch",
+"file": "def8308cda.mp3"
+},
+{
+"text": "W for Watch",
+"key": "w for watch",
+"file": "5023e92e0a.mp3"
+},
+{
+"text": "Wolf",
+"key": "wolf",
+"file": "6d55b5d75b.mp3"
+},
+{
+"text": "W for Wolf",
+"key": "w for wolf",
+"file": "28c5d6c1f0.mp3"
+},
+{
+"text": "Yellow",
+"key": "yellow",
+"file": "2f75ab669a.mp3"
+},
+{
+"text": "Y for Yellow",
+"key": "y for yellow",
+"file": "f52ac2dc87.mp3"
+},
+{
+"text": "Yarn",
+"key": "yarn",
+"file": "ab644e1846.mp3"
+},
+{
+"text": "Y for Yarn",
+"key": "y for yarn",
+"file": "bb84d1c7d0.mp3"
+},
+{
+"text": "Yo-yo",
+"key": "yo-yo",
+"file": "83d918cd63.mp3"
+},
+{
+"text": "Y for Yo-yo",
+"key": "y for yo-yo",
+"file": "a38677709a.mp3"
+},
+{
+"text": "Zebra",
+"key": "zebra",
+"file": "67fd592c9c.mp3"
+},
+{
+"text": "Z for Zebra",
+"key": "z for zebra",
+"file": "b1fa00619b.mp3"
+},
+{
+"text": "Zombie",
+"key": "zombie",
+"file": "af915208aa.mp3"
+},
+{
+"text": "Z for Zombie",
+"key": "z for zombie",
+"file": "ff4fb04bfa.mp3"
+},
+{
+"text": "red circle",
+"key": "red circle",
+"file": "27fb1d5541.mp3"
+},
+{
+"text": "blue circle",
+"key": "blue circle",
+"file": "0585a97ed0.mp3"
+},
+{
+"text": "green circle",
+"key": "green circle",
+"file": "ef2b52675e.mp3"
+},
+{
+"text": "yellow circle",
+"key": "yellow circle",
+"file": "6144610302.mp3"
+},
+{
+"text": "orange circle",
+"key": "orange circle",
+"file": "82dc484b87.mp3"
+},
+{
+"text": "purple circle",
+"key": "purple circle",
+"file": "49c2fba62c.mp3"
+},
+{
+"text": "red triangle",
+"key": "red triangle",
+"file": "631bc6c2f8.mp3"
+},
+{
+"text": "blue square",
+"key": "blue square",
+"file": "faf1768c66.mp3"
+},
+{
+"text": "orange diamond",
+"key": "orange diamond",
+"file": "b0bcf20457.mp3"
+},
+{
+"text": "red square",
+"key": "red square",
+"file": "b28dfe413f.mp3"
+}
+],
+"bn": [
+{
+"text": "১",
+"key": "১",
+"file": "48f4880a14.mp3"
+},
+{
+"text": "২",
+"key": "২",
+"file": "20bdb8428a.mp3"
+},
+{
+"text": "৩",
+"key": "৩",
+"file": "1f009da557.mp3"
+},
+{
+"text": "৪",
+"key": "৪",
+"file": "fc7376b626.mp3"
+},
+{
+"text": "৫",
+"key": "৫",
+"file": "0894094c2c.mp3"
+},
+{
+"text": "৬",
+"key": "৬",
+"file": "9395b09446.mp3"
+},
+{
+"text": "৭",
+"key": "৭",
+"file": "d0e75a8d9d.mp3"
+},
+{
+"text": "৮",
+"key": "৮",
+"file": "6ae51e5238.mp3"
+},
+{
+"text": "৯",
+"key": "৯",
+"file": "3a78658f71.mp3"
+},
+{
+"text": "১০",
+"key": "১০",
+"file": "4bf74382ef.mp3"
+},
+{
+"text": "১১",
+"key": "১১",
+"file": "d3c84c8652.mp3"
+},
+{
+"text": "১২",
+"key": "১২",
+"file": "180b1b2dd7.mp3"
+},
+{
+"text": "১৩",
+"key": "১৩",
+"file": "069177ef61.mp3"
+},
+{
+"text": "১৪",
+"key": "১৪",
+"file": "ead1cc428f.mp3"
+},
+{
+"text": "১৫",
+"key": "১৫",
+"file": "a1fc3088ce.mp3"
+},
+{
+"text": "১৬",
+"key": "১৬",
+"file": "03e2feaa88.mp3"
+},
+{
+"text": "১৭",
+"key": "১৭",
+"file": "f3a5fd7040.mp3"
+},
+{
+"text": "১৮",
+"key": "১৮",
+"file": "74d5aefd79.mp3"
+},
+{
+"text": "১৯",
+"key": "১৯",
+"file": "c7444ac6be.mp3"
+},
+{
+"text": "২০",
+"key": "২০",
+"file": "689b759db0.mp3"
+},
+{
+"text": "অ",
+"key": "অ",
+"file": "b6bdf3afa1.mp3"
+},
+{
+"text": "আ",
+"key": "আ",
+"file": "33059d86cc.mp3"
+},
+{
+"text": "ই",
+"key": "ই",
+"file": "eec2ebd22c.mp3"
+},
+{
+"text": "ঈ",
+"key": "ঈ",
+"file": "da1353eba8.mp3"
+},
+{
+"text": "উ",
+"key": "উ",
+"file": "696cb0f2d1.mp3"
+},
+{
+"text": "ঊ",
+"key": "ঊ",
+"file": "47ae2c978b.mp3"
+},
+{
+"text": "ঋ",
+"key": "ঋ",
+"file": "68aeeca80b.mp3"
+},
+{
+"text": "এ",
+"key": "এ",
+"file": "6afebcd234.mp3"
+},
+{
+"text": "ঐ",
+"key": "ঐ",
+"file": "919e392685.mp3"
+},
+{
+"text": "ও",
+"key": "ও",
+"file": "5ab3898b7a.mp3"
+},
+{
+"text": "ঔ",
+"key": "ঔ",
+"file": "a81e81ab56.mp3"
+},
+{
+"text": "ক",
+"key": "ক",
+"file": "1606b6fbb1.mp3"
+},
+{
+"text": "খ",
+"key": "খ",
+"file": "3213dc171b.mp3"
+},
+{
+"text": "গ",
+"key": "গ",
+"file": "f6d03988f0.mp3"
+},
+{
+"text": "ঘ",
+"key": "ঘ",
+"file": "0fe776d384.mp3"
+},
+{
+"text": "ঙ",
+"key": "ঙ",
+"file": "8f7822bb66.mp3"
+},
+{
+"text": "চ",
+"key": "চ",
+"file": "267e61eafe.mp3"
+},
+{
+"text": "ছ",
+"key": "ছ",
+"file": "9d5386e6ff.mp3"
+},
+{
+"text": "জ",
+"key": "জ",
+"file": "f72fea201c.mp3"
+},
+{
+"text": "ঝ",
+"key": "ঝ",
+"file": "4813cd50a3.mp3"
+},
+{
+"text": "ঞ",
+"key": "ঞ",
+"file": "1a626aa63e.mp3"
+},
+{
+"text": "ট",
+"key": "ট",
+"file": "aa206dbc32.mp3"
+},
+{
+"text": "ঠ",
+"key": "ঠ",
+"file": "452de1ef40.mp3"
+},
+{
+"text": "ড",
+"key": "ড",
+"file": "f413744a77.mp3"
+},
+{
+"text": "ঢ",
+"key": "ঢ",
+"file": "282e959f1e.mp3"
+},
+{
+"text": "ণ",
+"key": "ণ",
+"file": "4fccdb6878.mp3"
+},
+{
+"text": "ত",
+"key": "ত",
+"file": "693d74eb4d.mp3"
+},
+{
+"text": "থ",
+"key": "থ",
+"file": "d27cca028c.mp3"
+},
+{
+"text": "দ",
+"key": "দ",
+"file": "de3ea2d829.mp3"
+},
+{
+"text": "ধ",
+"key": "ধ",
+"file": "364bc3973b.mp3"
+},
+{
+"text": "ন",
+"key": "ন",
+"file": "ac0f3876e8.mp3"
+},
+{
+"text": "প",
+"key": "প",
+"file": "3f3225a488.mp3"
+},
+{
+"text": "ফ",
+"key": "ফ",
+"file": "bccf2c8c6d.mp3"
+},
+{
+"text": "ব",
+"key": "ব",
+"file": "62b6768a32.mp3"
+},
+{
+"text": "ভ",
+"key": "ভ",
+"file": "3c44cbe676.mp3"
+},
+{
+"text": "ম",
+"key": "ম",
+"file": "f9aef128c8.mp3"
+},
+{
+"text": "য",
+"key": "য",
+"file": "c9e5a32359.mp3"
+},
+{
+"text": "র",
+"key": "র",
+"file": "ab031f0ed0.mp3"
+},
+{
+"text": "ল",
+"key": "ল",
+"file": "302701b6ac.mp3"
+},
+{
+"text": "শ",
+"key": "শ",
+"file": "3b916350a3.mp3"
+},
+{
+"text": "ষ",
+"key": "ষ",
+"file": "a77a0fcaf8.mp3"
+},
+{
+"text": "স",
+"key": "স",
+"file": "e5a7938a94.mp3"
+},
+{
+"text": "হ",
+"key": "হ",
+"file": "112750969f.mp3"
+},
+{
+"text": "আম",
+"key": "আম",
+"file": "c1a4d686b2.mp3"
+},
+{
+"text": "আ তে আম",
+"key": "আ তে আম",
+"file": "aa34402027.mp3"
+},
+{
+"text": "আনারস",
+"key": "আনারস",
+"file": "4b618490a0.mp3"
+},
+{
+"text": "আ তে আনারস",
+"key": "আ তে আনারস",
+"file": "d0623433bd.mp3"
+},
+{
+"text": "আপেল",
+"key": "আপেল",
+"file": "8118eaf273.mp3"
+},
+{
+"text": "আ তে আপেল",
+"key": "আ তে আপেল",
+"file": "35bd64359c.mp3"
+},
+{
+"text": "ইলিশ",
+"key": "ইলিশ",
+"file": "d1d6eee7b5.mp3"
+},
+{
+"text": "ই তে ইলিশ",
+"key": "ই তে ইলিশ",
+"file": "7e95505f16.mp3"
+},
+{
+"text": "ইঁদুর",
+"key": "ইঁদুর",
+"file": "34a99d7839.mp3"
+},
+{
+"text": "ই তে ইঁদুর",
+"key": "ই তে ইঁদুর",
+"file": "f1e35ccbef.mp3"
+},
+{
+"text": "ইট",
+"key": "ইট",
+"file": "67e374c21b.mp3"
+},
+{
+"text": "ই তে ইট",
+"key": "ই তে ইট",
+"file": "af25f7bceb.mp3"
+},
+{
+"text": "ঈগল",
+"key": "ঈগল",
+"file": "8cc992e97b.mp3"
+},
+{
+"text": "ঈ তে ঈগল",
+"key": "ঈ তে ঈগল",
+"file": "60f92e64d7.mp3"
+},
+{
+"text": "উট",
+"key": "উট",
+"file": "2cabaf7b0c.mp3"
+},
+{
+"text": "উ তে উট",
+"key": "উ তে উট",
+"file": "093c2d5779.mp3"
+},
+{
+"text": "উপহার",
+"key": "উপহার",
+"file": "5978e704d0.mp3"
+},
+{
+"text": "উ তে উপহার",
+"key": "উ তে উপহার",
+"file": "093b0b3202.mp3"
+},
+{
+"text": "এরোপ্লেন",
+"key": "এরোপ্লেন",
+"file": "11c58a71d4.mp3"
+},
+{
+"text": "এ তে এরোপ্লেন",
+"key": "এ তে এরোপ্লেন",
+"file": "d6eae387b1.mp3"
+},
+{
+"text": "এক",
+"key": "এক",
+"file": "0b3a54509b.mp3"
+},
+{
+"text": "এ তে এক",
+"key": "এ তে এক",
+"file": "db47cc1fb1.mp3"
+},
+{
+"text": "ওষুধ",
+"key": "ওষুধ",
+"file": "86b04b73de.mp3"
+},
+{
+"text": "ও তে ওষুধ",
+"key": "ও তে ওষুধ",
+"file": "d98571a98b.mp3"
+},
+{
+"text": "কলা",
+"key": "কলা",
+"file": "e93880465e.mp3"
+},
+{
+"text": "ক তে কলা",
+"key": "ক তে কলা",
+"file": "a949a03877.mp3"
+},
+{
+"text": "কচ্ছপ",
+"key": "কচ্ছপ",
+"file": "fc1df058cc.mp3"
+},
+{
+"text": "ক তে কচ্ছপ",
+"key": "ক তে কচ্ছপ",
+"file": "54cba35f86.mp3"
+},
+{
+"text": "কলম",
+"key": "কলম",
+"file": "bdbe642258.mp3"
+},
+{
+"text": "ক তে কলম",
+"key": "ক তে কলম",
+"file": "17442eab41.mp3"
+},
+{
+"text": "খরগোশ",
+"key": "খরগোশ",
+"file": "caf15b3d06.mp3"
+},
+{
+"text": "খ তে খরগোশ",
+"key": "খ তে খরগোশ",
+"file": "a56d6f3b58.mp3"
+},
+{
+"text": "খাতা",
+"key": "খাতা",
+"file": "88d67fca0a.mp3"
+},
+{
+"text": "খ তে খাতা",
+"key": "খ তে খাতা",
+"file": "6ed7f893f4.mp3"
+},
+{
+"text": "খেলনা",
+"key": "খেলনা",
+"file": "f108f66763.mp3"
+},
+{
+"text": "খ তে খেলনা",
+"key": "খ তে খেলনা",
+"file": "544acf8cbb.mp3"
+},
+{
+"text": "গরু",
+"key": "গরু",
+"file": "7196d16b87.mp3"
+},
+{
+"text": "গ তে গরু",
+"key": "গ তে গরু",
+"file": "24299c7c36.mp3"
+},
+{
+"text": "গাছ",
+"key": "গাছ",
+"file": "e14a2cb163.mp3"
+},
+{
+"text": "গ তে গাছ",
+"key": "গ তে গাছ",
+"file": "b80d2f0956.mp3"
+},
+{
+"text": "গাড়ি",
+"key": "গাড়ি",
+"file": "f234398701.mp3"
+},
+{
+"text": "গ তে গাড়ি",
+"key": "গ তে গাড়ি",
+"file": "0c4e6611b2.mp3"
+},
+{
+"text": "ঘর",
+"key": "ঘর",
+"file": "a0385cf67b.mp3"
+},
+{
+"text": "ঘ তে ঘর",
+"key": "ঘ তে ঘর",
+"file": "af4f639b2b.mp3"
+},
+{
+"text": "ঘড়ি",
+"key": "ঘড়ি",
+"file": "06130eee61.mp3"
+},
+{
+"text": "ঘ তে ঘড়ি",
+"key": "ঘ তে ঘড়ি",
+"file": "bfcc13115f.mp3"
+},
+{
+"text": "ঘোড়া",
+"key": "ঘোড়া",
+"file": "487667e3b8.mp3"
+},
+{
+"text": "ঘ তে ঘোড়া",
+"key": "ঘ তে ঘোড়া",
+"file": "612f0d8ca2.mp3"
+},
+{
+"text": "চাঁদ",
+"key": "চাঁদ",
+"file": "e70937b610.mp3"
+},
+{
+"text": "চ তে চাঁদ",
+"key": "চ তে চাঁদ",
+"file": "af5a94a00a.mp3"
+},
+{
+"text": "চশমা",
+"key": "চশমা",
+"file": "d6802aaaaa.mp3"
+},
+{
+"text": "চ তে চশমা",
+"key": "চ তে চশমা",
+"file": "f63b1ee294.mp3"
+},
+{
+"text": "চামচ",
+"key": "চামচ",
+"file": "9b3ce80d71.mp3"
+},
+{
+"text": "চ তে চামচ",
+"key": "চ তে চামচ",
+"file": "ee2c55403e.mp3"
+},
+{
+"text": "চিংড়ি",
+"key": "চিংড়ি",
+"file": "710c3da3e1.mp3"
+},
+{
+"text": "চ তে চিংড়ি",
+"key": "চ তে চিংড়ি",
+"file": "67ba1edd40.mp3"
+},
+{
+"text": "ছাতা",
+"key": "ছাতা",
+"file": "2b541f098f.mp3"
+},
+{
+"text": "ছ তে ছাতা",
+"key": "ছ তে ছাতা",
+"file": "bb0f16777a.mp3"
+},
+{
+"text": "ছাগল",
+"key": "ছাগল",
+"file": "41d6266ca1.mp3"
+},
+{
+"text": "ছ তে ছাগল",
+"key": "ছ তে ছাগল",
+"file": "5533093404.mp3"
+},
+{
+"text": "ছবি",
+"key": "ছবি",
+"file": "72e87436c0.mp3"
+},
+{
+"text": "ছ তে ছবি",
+"key": "ছ তে ছবি",
+"file": "83dd3ede3d.mp3"
+},
+{
+"text": "জাহাজ",
+"key": "জাহাজ",
+"file": "a835c6bb4e.mp3"
+},
+{
+"text": "জ তে জাহাজ",
+"key": "জ তে জাহাজ",
+"file": "e19af51842.mp3"
+},
+{
+"text": "জুতা",
+"key": "জুতা",
+"file": "4affe0516d.mp3"
+},
+{
+"text": "জ তে জুতা",
+"key": "জ তে জুতা",
+"file": "dd779b4745.mp3"
+},
+{
+"text": "জল",
+"key": "জল",
+"file": "1a51c56829.mp3"
+},
+{
+"text": "জ তে জল",
+"key": "জ তে জল",
+"file": "1082d7d112.mp3"
+},
+{
+"text": "ঝুড়ি",
+"key": "ঝুড়ি",
+"file": "03d8b24bb2.mp3"
+},
+{
+"text": "ঝ তে ঝুড়ি",
+"key": "ঝ তে ঝুড়ি",
+"file": "d3145d516e.mp3"
+},
+{
+"text": "ঝিনুক",
+"key": "ঝিনুক",
+"file": "9ddff42222.mp3"
+},
+{
+"text": "ঝ তে ঝিনুক",
+"key": "ঝ তে ঝিনুক",
+"file": "7a83d931dd.mp3"
+},
+{
+"text": "টমেটো",
+"key": "টমেটো",
+"file": "80c23f11de.mp3"
+},
+{
+"text": "ট তে টমেটো",
+"key": "ট তে টমেটো",
+"file": "b12b878ff3.mp3"
+},
+{
+"text": "টেলিফোন",
+"key": "টেলিফোন",
+"file": "d1fd8a9035.mp3"
+},
+{
+"text": "ট তে টেলিফোন",
+"key": "ট তে টেলিফোন",
+"file": "58e56997d7.mp3"
+},
+{
+"text": "টিয়া",
+"key": "টিয়া",
+"file": "adb1593884.mp3"
+},
+{
+"text": "ট তে টিয়া",
+"key": "ট তে টিয়া",
+"file": "0b1371d84d.mp3"
+},
+{
+"text": "ডিম",
+"key": "ডিম",
+"file": "0e04a1d8c6.mp3"
+},
+{
+"text": "ড তে ডিম",
+"key": "ড তে ডিম",
+"file": "9ea1c04cb0.mp3"
+},
+{
+"text": "ডলফিন",
+"key": "ডলফিন",
+"file": "67b7db8c65.mp3"
+},
+{
+"text": "ড তে ডলফিন",
+"key": "ড তে ডলফিন",
+"file": "899a7cd886.mp3"
+},
+{
+"text": "ডাক্তার",
+"key": "ডাক্তার",
+"file": "367c25982f.mp3"
+},
+{
+"text": "ড তে ডাক্তার",
+"key": "ড তে ডাক্তার",
+"file": "35cb538109.mp3"
+},
+{
+"text": "ঢাক",
+"key": "ঢাক",
+"file": "406fb748a7.mp3"
+},
+{
+"text": "ঢ তে ঢাক",
+"key": "ঢ তে ঢাক",
+"file": "1d99ba4550.mp3"
+},
+{
+"text": "তারা",
+"key": "তারা",
+"file": "64ced9ee0d.mp3"
+},
+{
+"text": "ত তে তারা",
+"key": "ত তে তারা",
+"file": "886878a939.mp3"
+},
+{
+"text": "তরমুজ",
+"key": "তরমুজ",
+"file": "5a20087794.mp3"
+},
+{
+"text": "ত তে তরমুজ",
+"key": "ত তে তরমুজ",
+"file": "64e5432430.mp3"
+},
+{
+"text": "তালা",
+"key": "তালা",
+"file": "55b04504f4.mp3"
+},
+{
+"text": "ত তে তালা",
+"key": "ত তে তালা",
+"file": "87b9d0fffb.mp3"
+},
+{
+"text": "থালা",
+"key": "থালা",
+"file": "fedcfd2f7e.mp3"
+},
+{
+"text": "থ তে থালা",
+"key": "থ তে থালা",
+"file": "793e44e33c.mp3"
+},
+{
+"text": "দরজা",
+"key": "দরজা",
+"file": "2489419355.mp3"
+},
+{
+"text": "দ তে দরজা",
+"key": "দ তে দরজা",
+"file": "f9a1ee6cb6.mp3"
+},
+{
+"text": "দাঁত",
+"key": "দাঁত",
+"file": "1359e728f9.mp3"
+},
+{
+"text": "দ তে দাঁত",
+"key": "দ তে দাঁত",
+"file": "b064ff5bad.mp3"
+},
+{
+"text": "ধান",
+"key": "ধান",
+"file": "97a5e9410c.mp3"
+},
+{
+"text": "ধ তে ধান",
+"key": "ধ তে ধান",
+"file": "792a91ad09.mp3"
+},
+{
+"text": "নৌকা",
+"key": "নৌকা",
+"file": "5e9575ceba.mp3"
+},
+{
+"text": "ন তে নৌকা",
+"key": "ন তে নৌকা",
+"file": "ad928c9069.mp3"
+},
+{
+"text": "নাক",
+"key": "নাক",
+"file": "0387c78fb7.mp3"
+},
+{
+"text": "ন তে নাক",
+"key": "ন তে নাক",
+"file": "f7979f4214.mp3"
+},
+{
+"text": "নারকেল",
+"key": "নারকেল",
+"file": "fe48702e5e.mp3"
+},
+{
+"text": "ন তে নারকেল",
+"key": "ন তে নারকেল",
+"file": "7cb475d703.mp3"
+},
+{
+"text": "পাখি",
+"key": "পাখি",
+"file": "ffe97880ef.mp3"
+},
+{
+"text": "প তে পাখি",
+"key": "প তে পাখি",
+"file": "c760fce5a3.mp3"
+},
+{
+"text": "পিয়ানো",
+"key": "পিয়ানো",
+"file": "eb96a36c05.mp3"
+},
+{
+"text": "প তে পিয়ানো",
+"key": "প তে পিয়ানো",
+"file": "cf7515d79b.mp3"
+},
+{
+"text": "পেন্সিল",
+"key": "পেন্সিল",
+"file": "84546c3778.mp3"
+},
+{
+"text": "প তে পেন্সিল",
+"key": "প তে পেন্সিল",
+"file": "4fb1f042ef.mp3"
+},
+{
+"text": "ফুল",
+"key": "ফুল",
+"file": "fd8664d969.mp3"
+},
+{
+"text": "ফ তে ফুল",
+"key": "ফ তে ফুল",
+"file": "a54fdc032b.mp3"
+},
+{
+"text": "ফল",
+"key": "ফল",
+"file": "82e71f0dbb.mp3"
+},
+{
+"text": "ফ তে ফল",
+"key": "ফ তে ফল",
+"file": "c4842fe433.mp3"
+},
+{
+"text": "ফুটবল",
+"key": "ফুটবল",
+"file": "02476f7382.mp3"
+},
+{
+"text": "ফ তে ফুটবল",
+"key": "ফ তে ফুটবল",
+"file": "ee0d7391fc.mp3"
+},
+{
+"text": "বই",
+"key": "বই",
+"file": "fdcebc5a29.mp3"
+},
+{
+"text": "ব তে বই",
+"key": "ব তে বই",
+"file": "605d29f34e.mp3"
+},
+{
+"text": "বাঘ",
+"key": "বাঘ",
+"file": "4c2a9dace9.mp3"
+},
+{
+"text": "ব তে বাঘ",
+"key": "ব তে বাঘ",
+"file": "5743118504.mp3"
+},
+{
+"text": "বিড়াল",
+"key": "বিড়াল",
+"file": "a3c8831e58.mp3"
+},
+{
+"text": "ব তে বিড়াল",
+"key": "ব তে বিড়াল",
+"file": "8079bb5f9b.mp3"
+},
+{
+"text": "ভুট্টা",
+"key": "ভুট্টা",
+"file": "181aef992d.mp3"
+},
+{
+"text": "ভ তে ভুট্টা",
+"key": "ভ তে ভুট্টা",
+"file": "3105f0a6a4.mp3"
+},
+{
+"text": "ভাত",
+"key": "ভাত",
+"file": "a4269f2912.mp3"
+},
+{
+"text": "ভ তে ভাত",
+"key": "ভ তে ভাত",
+"file": "c7e288ce9f.mp3"
+},
+{
+"text": "মাছ",
+"key": "মাছ",
+"file": "93621d6e39.mp3"
+},
+{
+"text": "ম তে মাছ",
+"key": "ম তে মাছ",
+"file": "9192172282.mp3"
+},
+{
+"text": "মুরগি",
+"key": "মুরগি",
+"file": "d36e1cb86e.mp3"
+},
+{
+"text": "ম তে মুরগি",
+"key": "ম তে মুরগি",
+"file": "1a1b64674a.mp3"
+},
+{
+"text": "মেঘ",
+"key": "মেঘ",
+"file": "fd56589ecf.mp3"
+},
+{
+"text": "ম তে মেঘ",
+"key": "ম তে মেঘ",
+"file": "633b1b7570.mp3"
+},
+{
+"text": "রকেট",
+"key": "রকেট",
+"file": "037fe6dc3e.mp3"
+},
+{
+"text": "র তে রকেট",
+"key": "র তে রকেট",
+"file": "77fb00e46a.mp3"
+},
+{
+"text": "রং",
+"key": "রং",
+"file": "aa05e28226.mp3"
+},
+{
+"text": "র তে রং",
+"key": "র তে রং",
+"file": "72a2e862e5.mp3"
+},
+{
+"text": "রেলগাড়ি",
+"key": "রেলগাড়ি",
+"file": "a5ee270b27.mp3"
+},
+{
+"text": "র তে রেলগাড়ি",
+"key": "র তে রেলগাড়ি",
+"file": "79060f8e58.mp3"
+},
+{
+"text": "লাল",
+"key": "লাল",
+"file": "c5e3b60d39.mp3"
+},
+{
+"text": "ল তে লাল",
+"key": "ল তে লাল",
+"file": "8e3229abb8.mp3"
+},
+{
+"text": "লেবু",
+"key": "লেবু",
+"file": "87dcb4427f.mp3"
+},
+{
+"text": "ল তে লেবু",
+"key": "ল তে লেবু",
+"file": "e67cd7b90c.mp3"
+},
+{
+"text": "শিয়াল",
+"key": "শিয়াল",
+"file": "5c620829b3.mp3"
+},
+{
+"text": "শ তে শিয়াল",
+"key": "শ তে শিয়াল",
+"file": "1024374e21.mp3"
+},
+{
+"text": "শসা",
+"key": "শসা",
+"file": "71e20248dd.mp3"
+},
+{
+"text": "শ তে শসা",
+"key": "শ তে শসা",
+"file": "262baa5f58.mp3"
+},
+{
+"text": "সাপ",
+"key": "সাপ",
+"file": "afcd17eb82.mp3"
+},
+{
+"text": "স তে সাপ",
+"key": "স তে সাপ",
+"file": "cc70edcec7.mp3"
+},
+{
+"text": "সূর্য",
+"key": "সূর্য",
+"file": "25e111e8ec.mp3"
+},
+{
+"text": "স তে সূর্য",
+"key": "স তে সূর্য",
+"file": "bddffea4e7.mp3"
+},
+{
+"text": "সিংহ",
+"key": "সিংহ",
+"file": "84f22cda44.mp3"
+},
+{
+"text": "স তে সিংহ",
+"key": "স তে সিংহ",
+"file": "058fa72bc8.mp3"
+},
+{
+"text": "হাতি",
+"key": "হাতি",
+"file": "776fbbe801.mp3"
+},
+{
+"text": "হ তে হাতি",
+"key": "হ তে হাতি",
+"file": "9bf6f6184a.mp3"
+},
+{
+"text": "হরিণ",
+"key": "হরিণ",
+"file": "afea94aa6a.mp3"
+},
+{
+"text": "হ তে হরিণ",
+"key": "হ তে হরিণ",
+"file": "3fbee4e590.mp3"
+},
+{
+"text": "হাঁস",
+"key": "হাঁস",
+"file": "1dd92755a5.mp3"
+},
+{
+"text": "হ তে হাঁস",
+"key": "হ তে হাঁস",
+"file": "3f18621465.mp3"
+},
+{
+"text": "লাল বৃত্ত",
+"key": "লাল বৃত্ত",
+"file": "4e1cf081ef.mp3"
+},
+{
+"text": "নীল বৃত্ত",
+"key": "নীল বৃত্ত",
+"file": "cf4159484e.mp3"
+},
+{
+"text": "সবুজ বৃত্ত",
+"key": "সবুজ বৃত্ত",
+"file": "f1cb21ec95.mp3"
+},
+{
+"text": "হলুদ বৃত্ত",
+"key": "হলুদ বৃত্ত",
+"file": "9ad0c11343.mp3"
+},
+{
+"text": "কমলা বৃত্ত",
+"key": "কমলা বৃত্ত",
+"file": "513d5a904a.mp3"
+},
+{
+"text": "বেগুনি বৃত্ত",
+"key": "বেগুনি বৃত্ত",
+"file": "978c7d1f02.mp3"
+},
+{
+"text": "হার্ট",
+"key": "হার্ট",
+"file": "16df3ea00c.mp3"
+},
+{
+"text": "লাল ত্রিভুজ",
+"key": "লাল ত্রিভুজ",
+"file": "4da161859a.mp3"
+},
+{
+"text": "নীল বর্গ",
+"key": "নীল বর্গ",
+"file": "d2e3f46dca.mp3"
+},
+{
+"text": "কমলা রম্বস",
+"key": "কমলা রম্বস",
+"file": "0e6dd06b94.mp3"
+},
+{
+"text": "লাল বর্গ",
+"key": "লাল বর্গ",
+"file": "f1359992eb.mp3"
+}
+],
+"ar": [
+{
+"text": "١",
+"key": "١",
+"file": "068b0d7b01.mp3"
+},
+{
+"text": "٢",
+"key": "٢",
+"file": "e46aaa0ec7.mp3"
+},
+{
+"text": "٣",
+"key": "٣",
+"file": "88cc5a9020.mp3"
+},
+{
+"text": "٤",
+"key": "٤",
+"file": "0e24c8c84c.mp3"
+},
+{
+"text": "٥",
+"key": "٥",
+"file": "99bc9bbd00.mp3"
+},
+{
+"text": "٦",
+"key": "٦",
+"file": "9ecfc81414.mp3"
+},
+{
+"text": "٧",
+"key": "٧",
+"file": "3bb15106ab.mp3"
+},
+{
+"text": "٨",
+"key": "٨",
+"file": "b5abba8966.mp3"
+},
+{
+"text": "٩",
+"key": "٩",
+"file": "722c727d69.mp3"
+},
+{
+"text": "١٠",
+"key": "١٠",
+"file": "f3f8c92550.mp3"
+},
+{
+"text": "١١",
+"key": "١١",
+"file": "aa1b942f0e.mp3"
+},
+{
+"text": "١٢",
+"key": "١٢",
+"file": "454ab33bc8.mp3"
+},
+{
+"text": "١٣",
+"key": "١٣",
+"file": "231cf9ebb5.mp3"
+},
+{
+"text": "١٤",
+"key": "١٤",
+"file": "a69bd28dab.mp3"
+},
+{
+"text": "١٥",
+"key": "١٥",
+"file": "46654bd8dc.mp3"
+},
+{
+"text": "١٦",
+"key": "١٦",
+"file": "f850cd22bc.mp3"
+},
+{
+"text": "١٧",
+"key": "١٧",
+"file": "02faaffb85.mp3"
+},
+{
+"text": "١٨",
+"key": "١٨",
+"file": "b5416a842d.mp3"
+},
+{
+"text": "١٩",
+"key": "١٩",
+"file": "b9deb87288.mp3"
+},
+{
+"text": "٢٠",
+"key": "٢٠",
+"file": "118760f396.mp3"
+},
+{
+"text": "ا",
+"key": "ا",
+"file": "44e6a3283d.mp3"
+},
+{
+"text": "ب",
+"key": "ب",
+"file": "7b601f7c14.mp3"
+},
+{
+"text": "ت",
+"key": "ت",
+"file": "db98230e9c.mp3"
+},
+{
+"text": "ث",
+"key": "ث",
+"file": "9d1697dad3.mp3"
+},
+{
+"text": "ج",
+"key": "ج",
+"file": "fdb3abde15.mp3"
+},
+{
+"text": "ح",
+"key": "ح",
+"file": "d0f342df4f.mp3"
+},
+{
+"text": "خ",
+"key": "خ",
+"file": "c0a6317289.mp3"
+},
+{
+"text": "د",
+"key": "د",
+"file": "bbb22e8efd.mp3"
+},
+{
+"text": "ذ",
+"key": "ذ",
+"file": "19467ca1ca.mp3"
+},
+{
+"text": "ر",
+"key": "ر",
+"file": "468464297b.mp3"
+},
+{
+"text": "ز",
+"key": "ز",
+"file": "bee6576a92.mp3"
+},
+{
+"text": "س",
+"key": "س",
+"file": "ac4fbac763.mp3"
+},
+{
+"text": "ش",
+"key": "ش",
+"file": "b16f5cccb8.mp3"
+},
+{
+"text": "ص",
+"key": "ص",
+"file": "1ed221013b.mp3"
+},
+{
+"text": "ض",
+"key": "ض",
+"file": "09dc734b08.mp3"
+},
+{
+"text": "ط",
+"key": "ط",
+"file": "ec04f6c414.mp3"
+},
+{
+"text": "ظ",
+"key": "ظ",
+"file": "0062acf701.mp3"
+},
+{
+"text": "ع",
+"key": "ع",
+"file": "92ab008c96.mp3"
+},
+{
+"text": "غ",
+"key": "غ",
+"file": "0e4b2a658b.mp3"
+},
+{
+"text": "ف",
+"key": "ف",
+"file": "dbf99a0426.mp3"
+},
+{
+"text": "ق",
+"key": "ق",
+"file": "b424a4900a.mp3"
+},
+{
+"text": "ك",
+"key": "ك",
+"file": "18f1ea1acc.mp3"
+},
+{
+"text": "ل",
+"key": "ل",
+"file": "52eb49c35c.mp3"
+},
+{
+"text": "م",
+"key": "م",
+"file": "e5d08566ba.mp3"
+},
+{
+"text": "ن",
+"key": "ن",
+"file": "14dcc78d78.mp3"
+},
+{
+"text": "ه",
+"key": "ه",
+"file": "1848037d03.mp3"
+},
+{
+"text": "و",
+"key": "و",
+"file": "2e3e75c4e8.mp3"
+},
+{
+"text": "ي",
+"key": "ي",
+"file": "73f4a010d4.mp3"
+},
+{
+"text": "أسد",
+"key": "أسد",
+"file": "14c122d455.mp3"
+},
+{
+"text": "ا، أسد",
+"key": "ا، أسد",
+"file": "f3f9c05de9.mp3"
+},
+{
+"text": "أرنب",
+"key": "أرنب",
+"file": "e4f8f9d734.mp3"
+},
+{
+"text": "ا، أرنب",
+"key": "ا، أرنب",
+"file": "ed91de0102.mp3"
+},
+{
+"text": "أناناس",
+"key": "أناناس",
+"file": "896c8c8343.mp3"
+},
+{
+"text": "ا، أناناس",
+"key": "ا، أناناس",
+"file": "004d646d21.mp3"
+},
+{
+"text": "بطة",
+"key": "بطة",
+"file": "4a72fcae6c.mp3"
+},
+{
+"text": "ب، بطة",
+"key": "ب، بطة",
+"file": "663b33dc1c.mp3"
+},
+{
+"text": "بقرة",
+"key": "بقرة",
+"file": "515afb439f.mp3"
+},
+{
+"text": "ب، بقرة",
+"key": "ب، بقرة",
+"file": "613d957085.mp3"
+},
+{
+"text": "بيت",
+"key": "بيت",
+"file": "ca99d628e5.mp3"
+},
+{
+"text": "ب، بيت",
+"key": "ب، بيت",
+"file": "11ea745332.mp3"
+},
+{
+"text": "بطيخ",
+"key": "بطيخ",
+"file": "a07687a8d7.mp3"
+},
+{
+"text": "ب، بطيخ",
+"key": "ب، بطيخ",
+"file": "aca6206e92.mp3"
+},
+{
+"text": "تفاحة",
+"key": "تفاحة",
+"file": "3eca55cc31.mp3"
+},
+{
+"text": "ت، تفاحة",
+"key": "ت، تفاحة",
+"file": "08c9214082.mp3"
+},
+{
+"text": "تاج",
+"key": "تاج",
+"file": "0f9bf5828e.mp3"
+},
+{
+"text": "ت، تاج",
+"key": "ت، تاج",
+"file": "ac8c8fe372.mp3"
+},
+{
+"text": "تمساح",
+"key": "تمساح",
+"file": "acf5c8b77a.mp3"
+},
+{
+"text": "ت، تمساح",
+"key": "ت، تمساح",
+"file": "39b130baae.mp3"
+},
+{
+"text": "ثعلب",
+"key": "ثعلب",
+"file": "e7067e40e0.mp3"
+},
+{
+"text": "ث، ثعلب",
+"key": "ث، ثعلب",
+"file": "7070956658.mp3"
+},
+{
+"text": "ثلج",
+"key": "ثلج",
+"file": "35220109ca.mp3"
+},
+{
+"text": "ث، ثلج",
+"key": "ث، ثلج",
+"file": "cc77d45fc7.mp3"
+},
+{
+"text": "ثوم",
+"key": "ثوم",
+"file": "d25185c44e.mp3"
+},
+{
+"text": "ث، ثوم",
+"key": "ث، ثوم",
+"file": "cd8836dbb7.mp3"
+},
+{
+"text": "جمل",
+"key": "جمل",
+"file": "c8986525ea.mp3"
+},
+{
+"text": "ج، جمل",
+"key": "ج، جمل",
+"file": "0f210d4e26.mp3"
+},
+{
+"text": "جزر",
+"key": "جزر",
+"file": "0407de247f.mp3"
+},
+{
+"text": "ج، جزر",
+"key": "ج، جزر",
+"file": "9c3984bdd8.mp3"
+},
+{
+"text": "جرس",
+"key": "جرس",
+"file": "26f543bea6.mp3"
+},
+{
+"text": "ج، جرس",
+"key": "ج، جرس",
+"file": "7ddda60bce.mp3"
+},
+{
+"text": "جبل",
+"key": "جبل",
+"file": "5da9c485d4.mp3"
+},
+{
+"text": "ج، جبل",
+"key": "ج، جبل",
+"file": "11707953b6.mp3"
+},
+{
+"text": "حصان",
+"key": "حصان",
+"file": "2e4c4da0e8.mp3"
+},
+{
+"text": "ح، حصان",
+"key": "ح، حصان",
+"file": "934de86cca.mp3"
+},
+{
+"text": "حوت",
+"key": "حوت",
+"file": "e0cef79edc.mp3"
+},
+{
+"text": "ح، حوت",
+"key": "ح، حوت",
+"file": "677cfc5033.mp3"
+},
+{
+"text": "حذاء",
+"key": "حذاء",
+"file": "9016bb5932.mp3"
+},
+{
+"text": "ح، حذاء",
+"key": "ح، حذاء",
+"file": "be626b0fef.mp3"
+},
+{
+"text": "حلزون",
+"key": "حلزون",
+"file": "d3c5746ed1.mp3"
+},
+{
+"text": "ح، حلزون",
+"key": "ح، حلزون",
+"file": "8cb1b56e95.mp3"
+},
+{
+"text": "خروف",
+"key": "خروف",
+"file": "0414d9b68e.mp3"
+},
+{
+"text": "خ، خروف",
+"key": "خ، خروف",
+"file": "20532f91b3.mp3"
+},
+{
+"text": "خيار",
+"key": "خيار",
+"file": "4659f744ef.mp3"
+},
+{
+"text": "خ، خيار",
+"key": "خ، خيار",
+"file": "5bc35f41ec.mp3"
+},
+{
+"text": "خاتم",
+"key": "خاتم",
+"file": "8ef1ea112c.mp3"
+},
+{
+"text": "خ، خاتم",
+"key": "خ، خاتم",
+"file": "3ec18cea7b.mp3"
+},
+{
+"text": "خبز",
+"key": "خبز",
+"file": "7084262143.mp3"
+},
+{
+"text": "خ، خبز",
+"key": "خ، خبز",
+"file": "22b77b2de8.mp3"
+},
+{
+"text": "دجاجة",
+"key": "دجاجة",
+"file": "d1bdb2b960.mp3"
+},
+{
+"text": "د، دجاجة",
+"key": "د، دجاجة",
+"file": "5aee6fc21f.mp3"
+},
+{
+"text": "دب",
+"key": "دب",
+"file": "45fd16e2c0.mp3"
+},
+{
+"text": "د، دب",
+"key": "د، دب",
+"file": "f71bced0cd.mp3"
+},
+{
+"text": "دراجة",
+"key": "دراجة",
+"file": "50c13d4a46.mp3"
+},
+{
+"text": "د، دراجة",
+"key": "د، دراجة",
+"file": "5ce24a857b.mp3"
+},
+{
+"text": "ذرة",
+"key": "ذرة",
+"file": "bddfbf2525.mp3"
+},
+{
+"text": "ذ، ذرة",
+"key": "ذ، ذرة",
+"file": "89eb287eab.mp3"
+},
+{
+"text": "ذئب",
+"key": "ذئب",
+"file": "4e94b680d2.mp3"
+},
+{
+"text": "ذ، ذئب",
+"key": "ذ، ذئب",
+"file": "ce65a89fe1.mp3"
+},
+{
+"text": "رسالة",
+"key": "رسالة",
+"file": "c89c4a70ad.mp3"
+},
+{
+"text": "ر، رسالة",
+"key": "ر، رسالة",
+"file": "369d7b0e17.mp3"
+},
+{
+"text": "راديو",
+"key": "راديو",
+"file": "c1c4eb782a.mp3"
+},
+{
+"text": "ر، راديو",
+"key": "ر، راديو",
+"file": "1930a8b327.mp3"
+},
+{
+"text": "زرافة",
+"key": "زرافة",
+"file": "fa5350c526.mp3"
+},
+{
+"text": "ز، زرافة",
+"key": "ز، زرافة",
+"file": "eb65f29d37.mp3"
+},
+{
+"text": "زهرة",
+"key": "زهرة",
+"file": "17593eb601.mp3"
+},
+{
+"text": "ز، زهرة",
+"key": "ز، زهرة",
+"file": "b25525c99a.mp3"
+},
+{
+"text": "سمكة",
+"key": "سمكة",
+"file": "790d43a4bd.mp3"
+},
+{
+"text": "س، سمكة",
+"key": "س، سمكة",
+"file": "bc37a5ba5e.mp3"
+},
+{
+"text": "سيارة",
+"key": "سيارة",
+"file": "f4b1d5be94.mp3"
+},
+{
+"text": "س، سيارة",
+"key": "س، سيارة",
+"file": "3d2d2c7e5f.mp3"
+},
+{
+"text": "ساعة",
+"key": "ساعة",
+"file": "21a2d41708.mp3"
+},
+{
+"text": "س، ساعة",
+"key": "س، ساعة",
+"file": "01ea654c25.mp3"
+},
+{
+"text": "سلحفاة",
+"key": "سلحفاة",
+"file": "d24c3f20ce.mp3"
+},
+{
+"text": "س، سلحفاة",
+"key": "س، سلحفاة",
+"file": "66c94880d8.mp3"
+},
+{
+"text": "شمس",
+"key": "شمس",
+"file": "25c7807c81.mp3"
+},
+{
+"text": "ش، شمس",
+"key": "ش، شمس",
+"file": "2c70f565f9.mp3"
+},
+{
+"text": "شجرة",
+"key": "شجرة",
+"file": "1f3931fb91.mp3"
+},
+{
+"text": "ش، شجرة",
+"key": "ش، شجرة",
+"file": "16bc14aa98.mp3"
+},
+{
+"text": "شمعة",
+"key": "شمعة",
+"file": "b9b961fdc2.mp3"
+},
+{
+"text": "ش، شمعة",
+"key": "ش، شمعة",
+"file": "0f426fa469.mp3"
+},
+{
+"text": "صاروخ",
+"key": "صاروخ",
+"file": "a4cdbb334d.mp3"
+},
+{
+"text": "ص، صاروخ",
+"key": "ص، صاروخ",
+"file": "0f46139bd5.mp3"
+},
+{
+"text": "صابون",
+"key": "صابون",
+"file": "4c0f9e76eb.mp3"
+},
+{
+"text": "ص، صابون",
+"key": "ص، صابون",
+"file": "cf95a94d09.mp3"
+},
+{
+"text": "صقر",
+"key": "صقر",
+"file": "fbe5211cea.mp3"
+},
+{
+"text": "ص، صقر",
+"key": "ص، صقر",
+"file": "a4d6fc3b12.mp3"
+},
+{
+"text": "ضفدع",
+"key": "ضفدع",
+"file": "5fce609024.mp3"
+},
+{
+"text": "ض، ضفدع",
+"key": "ض، ضفدع",
+"file": "44a2aa9986.mp3"
+},
+{
+"text": "ضرس",
+"key": "ضرس",
+"file": "eda87edec7.mp3"
+},
+{
+"text": "ض، ضرس",
+"key": "ض، ضرس",
+"file": "11fc320d2e.mp3"
+},
+{
+"text": "طائرة",
+"key": "طائرة",
+"file": "a6d87224c2.mp3"
+},
+{
+"text": "ط، طائرة",
+"key": "ط، طائرة",
+"file": "c2553a2953.mp3"
+},
+{
+"text": "طبل",
+"key": "طبل",
+"file": "889dabaa57.mp3"
+},
+{
+"text": "ط، طبل",
+"key": "ط، طبل",
+"file": "07a2da73e7.mp3"
+},
+{
+"text": "طاووس",
+"key": "طاووس",
+"file": "5642bcfd58.mp3"
+},
+{
+"text": "ط، طاووس",
+"key": "ط، طاووس",
+"file": "ed3ce257ed.mp3"
+},
+{
+"text": "ظبي",
+"key": "ظبي",
+"file": "41e5e92379.mp3"
+},
+{
+"text": "ظ، ظبي",
+"key": "ظ، ظبي",
+"file": "9611964ade.mp3"
+},
+{
+"text": "ظفر",
+"key": "ظفر",
+"file": "775511df81.mp3"
+},
+{
+"text": "ظ، ظفر",
+"key": "ظ، ظفر",
+"file": "3e8103eff0.mp3"
+},
+{
+"text": "عنب",
+"key": "عنب",
+"file": "88a3f0e69c.mp3"
+},
+{
+"text": "ع، عنب",
+"key": "ع، عنب",
+"file": "9d196b98e0.mp3"
+},
+{
+"text": "عصفور",
+"key": "عصفور",
+"file": "d0d21bd0d3.mp3"
+},
+{
+"text": "ع، عصفور",
+"key": "ع، عصفور",
+"file": "317d71d73e.mp3"
+},
+{
+"text": "عسل",
+"key": "عسل",
+"file": "51b043d6d4.mp3"
+},
+{
+"text": "ع، عسل",
+"key": "ع، عسل",
+"file": "0778796fad.mp3"
+},
+{
+"text": "غيمة",
+"key": "غيمة",
+"file": "9f96ae9268.mp3"
+},
+{
+"text": "غ، غيمة",
+"key": "غ، غيمة",
+"file": "c8183a1769.mp3"
+},
+{
+"text": "غوريلا",
+"key": "غوريلا",
+"file": "89ee785290.mp3"
+},
+{
+"text": "غ، غوريلا",
+"key": "غ، غوريلا",
+"file": "6576bf904a.mp3"
+},
+{
+"text": "فيل",
+"key": "فيل",
+"file": "f4b4d6da79.mp3"
+},
+{
+"text": "ف، فيل",
+"key": "ف، فيل",
+"file": "30676c6cf1.mp3"
+},
+{
+"text": "فراشة",
+"key": "فراشة",
+"file": "dd2c421f80.mp3"
+},
+{
+"text": "ف، فراشة",
+"key": "ف، فراشة",
+"file": "472ae4f3d9.mp3"
+},
+{
+"text": "فأر",
+"key": "فأر",
+"file": "dfdde05451.mp3"
+},
+{
+"text": "ف، فأر",
+"key": "ف، فأر",
+"file": "6dc5c1bcea.mp3"
+},
+{
+"text": "فراولة",
+"key": "فراولة",
+"file": "20eb076ab7.mp3"
+},
+{
+"text": "ف، فراولة",
+"key": "ف، فراولة",
+"file": "3eda56603a.mp3"
+},
+{
+"text": "قمر",
+"key": "قمر",
+"file": "e613501a32.mp3"
+},
+{
+"text": "ق، قمر",
+"key": "ق، قمر",
+"file": "92f21ac599.mp3"
+},
+{
+"text": "قطة",
+"key": "قطة",
+"file": "203a0099cd.mp3"
+},
+{
+"text": "ق، قطة",
+"key": "ق، قطة",
+"file": "382c289324.mp3"
+},
+{
+"text": "قلب",
+"key": "قلب",
+"file": "7783831113.mp3"
+},
+{
+"text": "ق، قلب",
+"key": "ق، قلب",
+"file": "056db1a548.mp3"
+},
+{
+"text": "قلم",
+"key": "قلم",
+"file": "7acf6886c9.mp3"
+},
+{
+"text": "ق، قلم",
+"key": "ق، قلم",
+"file": "28e8dafcbf.mp3"
+},
+{
+"text": "قرد",
+"key": "قرد",
+"file": "30d57856be.mp3"
+},
+{
+"text": "ق، قرد",
+"key": "ق، قرد",
+"file": "b8f35b855f.mp3"
+},
+{
+"text": "كلب",
+"key": "كلب",
+"file": "040d94e3f3.mp3"
+},
+{
+"text": "ك، كلب",
+"key": "ك، كلب",
+"file": "15e294fca2.mp3"
+},
+{
+"text": "كرة",
+"key": "كرة",
+"file": "2f520ffbee.mp3"
+},
+{
+"text": "ك، كرة",
+"key": "ك، كرة",
+"file": "ce36e09172.mp3"
+},
+{
+"text": "كتاب",
+"key": "كتاب",
+"file": "4d63a6aafc.mp3"
+},
+{
+"text": "ك، كتاب",
+"key": "ك، كتاب",
+"file": "d6c260cab1.mp3"
+},
+{
+"text": "كرسي",
+"key": "كرسي",
+"file": "12432d0b6b.mp3"
+},
+{
+"text": "ك، كرسي",
+"key": "ك، كرسي",
+"file": "ef03514561.mp3"
+},
+{
+"text": "ليمون",
+"key": "ليمون",
+"file": "f445bd2d1f.mp3"
+},
+{
+"text": "ل، ليمون",
+"key": "ل، ليمون",
+"file": "5bbe59931f.mp3"
+},
+{
+"text": "لعبة",
+"key": "لعبة",
+"file": "a1b13c76d3.mp3"
+},
+{
+"text": "ل، لعبة",
+"key": "ل، لعبة",
+"file": "04d0ba2066.mp3"
+},
+{
+"text": "لسان",
+"key": "لسان",
+"file": "bf9aadcc26.mp3"
+},
+{
+"text": "ل، لسان",
+"key": "ل، لسان",
+"file": "1178cddb94.mp3"
+},
+{
+"text": "موز",
+"key": "موز",
+"file": "e92db51356.mp3"
+},
+{
+"text": "م، موز",
+"key": "م، موز",
+"file": "6337b35e4f.mp3"
+},
+{
+"text": "مفتاح",
+"key": "مفتاح",
+"file": "7bb865b52b.mp3"
+},
+{
+"text": "م، مفتاح",
+"key": "م، مفتاح",
+"file": "b8285893d0.mp3"
+},
+{
+"text": "مظلة",
+"key": "مظلة",
+"file": "9af8585fb8.mp3"
+},
+{
+"text": "م، مظلة",
+"key": "م، مظلة",
+"file": "ef8fd2a192.mp3"
+},
+{
+"text": "نجمة",
+"key": "نجمة",
+"file": "35267e0eb7.mp3"
+},
+{
+"text": "ن، نجمة",
+"key": "ن، نجمة",
+"file": "785ad43237.mp3"
+},
+{
+"text": "نحلة",
+"key": "نحلة",
+"file": "2e896406cc.mp3"
+},
+{
+"text": "ن، نحلة",
+"key": "ن، نحلة",
+"file": "9135070566.mp3"
+},
+{
+"text": "نظارة",
+"key": "نظارة",
+"file": "0b535d8881.mp3"
+},
+{
+"text": "ن، نظارة",
+"key": "ن، نظارة",
+"file": "50f95f45bf.mp3"
+},
+{
+"text": "نمر",
+"key": "نمر",
+"file": "7731ca01cf.mp3"
+},
+{
+"text": "ن، نمر",
+"key": "ن، نمر",
+"file": "061f96cd6d.mp3"
+},
+{
+"text": "هدية",
+"key": "هدية",
+"file": "7221ed2fe4.mp3"
+},
+{
+"text": "ه، هدية",
+"key": "ه، هدية",
+"file": "80f3e593e8.mp3"
+},
+{
+"text": "هاتف",
+"key": "هاتف",
+"file": "42bd17f068.mp3"
+},
+{
+"text": "ه، هاتف",
+"key": "ه، هاتف",
+"file": "10427ac12d.mp3"
+},
+{
+"text": "وردة",
+"key": "وردة",
+"file": "a180fe6946.mp3"
+},
+{
+"text": "و، وردة",
+"key": "و، وردة",
+"file": "67aa8674fe.mp3"
+},
+{
+"text": "ولد",
+"key": "ولد",
+"file": "46a2aeaaf1.mp3"
+},
+{
+"text": "و، ولد",
+"key": "و، ولد",
+"file": "7114171192.mp3"
+},
+{
+"text": "يد",
+"key": "يد",
+"file": "dad64a6b03.mp3"
+},
+{
+"text": "ي، يد",
+"key": "ي، يد",
+"file": "95e01ae3cd.mp3"
+},
+{
+"text": "يمامة",
+"key": "يمامة",
+"file": "843bc8afdb.mp3"
+},
+{
+"text": "ي، يمامة",
+"key": "ي، يمامة",
+"file": "7808c23518.mp3"
+},
+{
+"text": "يخت",
+"key": "يخت",
+"file": "53b15efe32.mp3"
+},
+{
+"text": "ي، يخت",
+"key": "ي، يخت",
+"file": "3a6e126563.mp3"
+},
+{
+"text": "دائرة حمراء",
+"key": "دائرة حمراء",
+"file": "eab7ee7643.mp3"
+},
+{
+"text": "دائرة زرقاء",
+"key": "دائرة زرقاء",
+"file": "aca1d1e0ba.mp3"
+},
+{
+"text": "دائرة خضراء",
+"key": "دائرة خضراء",
+"file": "633d9dfb0a.mp3"
+},
+{
+"text": "دائرة صفراء",
+"key": "دائرة صفراء",
+"file": "3c2f299d10.mp3"
+},
+{
+"text": "دائرة برتقالية",
+"key": "دائرة برتقالية",
+"file": "22299856fb.mp3"
+},
+{
+"text": "دائرة بنفسجية",
+"key": "دائرة بنفسجية",
+"file": "5cff5cfc4f.mp3"
+},
+{
+"text": "مثلث أحمر",
+"key": "مثلث أحمر",
+"file": "fbb5f368bb.mp3"
+},
+{
+"text": "مربع أزرق",
+"key": "مربع أزرق",
+"file": "f9d6ecd719.mp3"
+},
+{
+"text": "معين برتقالي",
+"key": "معين برتقالي",
+"file": "75654e4cf8.mp3"
+},
+{
+"text": "مربع أحمر",
+"key": "مربع أحمر",
+"file": "ec36ad0dc9.mp3"
+}
+]
+}

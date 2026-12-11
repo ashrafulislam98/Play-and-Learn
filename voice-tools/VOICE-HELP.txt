@@ -1,0 +1,35 @@
+VOICE FILES FOR PLAY AND LEARN
+==============================
+The app already plays voice files if they exist in the "audio" folder next to index.html.
+If a file is missing, it falls back to the phone's own voice, so you can add voices step by step.
+
+OPTION A - Make the voices on your PC (free, about 690 short files)
+1. Copy make_voices.py, phrases.json and phrases.csv into the SAME folder as index.html
+   (the unzipped website folder).
+2. Open a terminal in that folder and run:
+       pip install edge-tts
+       python make_voices.py
+   It makes a folder called "audio" (en, bn, ar sub-folders plus index.json).
+   Voices used: English = Ana (a child voice), Bangla = Nabanita, Arabic = Zariyah.
+   Slower speech: python make_voices.py --rate=-35%
+   Other voice: python make_voices.py --bn-voice bn-BD-PradeepNeural
+   Only one language: python make_voices.py --only bn
+3. Upload the whole "audio" folder to GitHub (see below).
+
+OPTION B - Record your own voice (best sound for your child)
+1. Open phrases.csv in Excel. Column 2 is what to say, column 3 is the file name to save it as.
+2. Record each phrase (phone voice recorder is fine), save as MP3 with that exact file name
+   inside audio/en, audio/bn or audio/ar.
+3. Run "python make_voices.py" once. It keeps your recordings and writes audio/index.json.
+   (You can record only some phrases; the script can also make the rest.)
+
+UPLOADING MANY FILES TO GITHUB
+The GitHub website accepts only 100 files per upload. For ~690 files use GitHub Desktop
+(desktop.github.com): clone your repository, copy the "audio" folder into it,
+then Commit and Push. Or upload the folder in 7 batches of 100.
+
+LICENCE NOTE
+edge-tts uses Microsoft's online voices through an unofficial route. That is fine for
+your family. If you publish the app on the Play Store or sell it, use your own recordings
+or a text-to-speech service whose licence allows use in apps (for example Azure Speech
+or Google Cloud Text-to-Speech) and check their terms.
