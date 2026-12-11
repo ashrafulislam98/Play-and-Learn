@@ -28,11 +28,11 @@ button{font:inherit;color:var(--ink);cursor:pointer;-webkit-tap-highlight-color:
 .tile{border:2px solid var(--line);background:var(--hex);border-radius:18px;padding:14px 6px;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:18px}
 .tile b{font-size:40px;line-height:1}
 .tile:active{background:var(--on)}
-#bar{display:flex;align-items:center;gap:12px;width:min(96vw,620px);justify-content:space-between}
+#bar{display:flex;align-items:center;gap:12px;width:min(94vw,620px);justify-content:space-between}
 #back{border:2px solid var(--line);background:var(--hex);border-radius:999px;padding:6px 16px;font-size:18px}
 #stars{font-size:clamp(18px,4vw,26px);min-height:1.4em;letter-spacing:2px}
 #hint{font-size:16px;opacity:.75;margin-top:2px;text-align:center}
-svg{width:min(96vw,68vh,620px);height:auto;display:block}
+svg{width:min(100vw,72vh,680px);height:auto;display:block}
 .cell{cursor:pointer;-webkit-tap-highlight-color:transparent;transform-box:fill-box;transform-origin:center}
 polygon{fill:var(--hex);stroke:var(--line);stroke-width:2;stroke-linejoin:round;transition:fill .15s}
 text{fill:var(--num);font-family:"Fredoka","Noto Sans Bengali","Noto Kufi Arabic",system-ui,sans-serif;font-weight:600;text-anchor:middle;dominant-baseline:central;pointer-events:none}
@@ -55,7 +55,7 @@ text.acc{fill:var(--dot)}
 </main>
 <main id="play" hidden>
   <div id="bar"><button id="back" aria-label="Back to games">‹ Games</button><div id="stars" aria-live="polite"></div></div>
-  <svg id="board" viewBox="-230 -230 460 460" role="group" aria-label="Answer board"></svg>
+  <svg id="board" viewBox="-166 -160 332 320" role="group" aria-label="Answer board"></svg>
   <div id="hint"></div>
 </main>
 <script>
