@@ -14,7 +14,7 @@
   --bg:#fff7ee;--hex:#fff;--line:#2b2b33;--num:#f26a21;--dot:#ff2d8f;--good:#2fbf5b;--bad:#e5383b;--ink:#2b2b33;--on:#ffe3cc}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d1b26;--hex:#2a2735;--line:#8d88a3;--num:#ff8a4c;--dot:#ff5cab;--ink:#f3effa;--on:#4a3b3a}}
 :root[data-theme="dark"]{--bg:#1d1b26;--hex:#2a2735;--line:#8d88a3;--num:#ff8a4c;--dot:#ff5cab;--ink:#f3effa;--on:#4a3b3a}
-[hidden]{display:none!important}
+[hidden],.off{display:none!important}
 html{height:100%}
 body{min-height:100%;margin:0;background:var(--bg);color:var(--ink);font-family:"Fredoka","Noto Sans Bengali","Noto Kufi Arabic","Trebuchet MS",system-ui,sans-serif;
   display:flex;flex-direction:column;align-items:center;justify-content:center;-webkit-user-select:none;user-select:none;touch-action:manipulation}
@@ -83,6 +83,7 @@ text.acc{fill:var(--dot)}
   <h1>Play and learn</h1>
   <div id="langs"></div>
   <div id="tiles"></div>
+  <div id="ver" style="opacity:.5;font-size:14px;margin-top:14px">Version 4</div>
 </main>
 <main id="play" hidden>
   <div id="bar"><button id="back" aria-label="Back to games">‹ Games</button><div id="stars" aria-live="polite"></div></div>
@@ -126,7 +127,15 @@ function emoMk(e){return function(g,x,y,s){txt(g,x,y,e,s*2.4,"emo");};}
 function R_(c,ans,ds,say){var all=shuffle([ans].concat(ds));return{c:c,o:all,a:all.indexOf(ans),s:say};}
 function T(x){return{t:x};}
 function beep(f,d){try{var C=window.AudioContext||window.webkitAudioContext;if(!C)return;window._ac=window._ac||new C();var o=window._ac.createOscillator(),g=window._ac.createGain();o.frequency.value=f;g.gain.value=.08;o.connect(g);g.connect(window._ac.destination);o.start();o.stop(window._ac.currentTime+d);}catch(e){}}
-function say(t,l){try{if(!window.speechSynthesis||!t)return;var u=new SpeechSynthesisUtterance(t);u.lang=l;u.rate=.8;speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
+var VO=[];function loadV(){try{VO=speechSynthesis.getVoices()||[];}catch(e){}}
+try{loadV();speechSynthesis.onvoiceschanged=loadV;}catch(e){}
+function nl(x){return x.toLowerCase().replace("_","-");}
+function best(l){var p=nl(l).slice(0,2),c=VO.filter(function(v){return v.lang&&nl(v.lang).indexOf(p)===0;});if(!c.length)return null;
+  var sc=function(v){var n=v.name.toLowerCase(),x=0;if(/neural|natural|online|premium|enhanced/.test(n))x+=3;if(/google/.test(n))x+=2;
+    if(v.localService===false)x+=navigator.onLine===false?-10:1;if(nl(v.lang)===nl(l))x+=1;return x;};
+  c.sort(function(a,b){return sc(b)-sc(a)});return c[0];}
+function say(t,l){try{if(!window.speechSynthesis||!t)return;var u=new SpeechSynthesisUtterance(t),v=best(l);if(v){u.voice=v;u.lang=v.lang;}else u.lang=l;
+  u.rate=.65;u.pitch=1.05;speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
 
 var SH=["🔴","🔵","🟢","🟡","🟠","🟣","⭐","❤️","🔺","🟦","🔶","🟥"];
 var PIC=["🍎","🐥","🚗","🌟","🐟","🎈"];
@@ -265,7 +274,7 @@ function choose(g,i){
     if(!S.mistake)S.score++;stars();setTimeout(newRound,1500);
   }else{g.classList.add("bad");beep(220,.25);S.mistake=true;S.score=0;stars();}
 }
-function start(g){S.game=g;S.score=0;S.last=null;$("home").hidden=true;$("play").hidden=false;$("hint").textContent=g.h;stars();board.style.display=g.dom?"none":"block";area.hidden=!g.dom;if(g.dom)runDom();else newRound();}
+function start(g){S.game=g;S.score=0;S.last=null;$("home").hidden=true;$("play").hidden=false;$("hint").textContent=g.h;stars();board.classList.toggle("off",!!g.dom);area.hidden=!g.dom;if(g.dom)runDom();else newRound();}
 function home(){$("play").hidden=true;$("home").hidden=false;
   $("langs").innerHTML="";Object.keys(LANGS).forEach(function(k){
     var b=document.createElement("button");b.className="lang"+(k===S.lang?" on":"");b.textContent=LANGS[k].n;
