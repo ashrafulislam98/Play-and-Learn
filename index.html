@@ -265,7 +265,7 @@ function choose(g,i){
     if(!S.mistake)S.score++;stars();setTimeout(newRound,1500);
   }else{g.classList.add("bad");beep(220,.25);S.mistake=true;S.score=0;stars();}
 }
-function start(g){S.game=g;S.score=0;S.last=null;$("home").hidden=true;$("play").hidden=false;$("hint").textContent=g.h;stars();board.hidden=!!g.dom;area.hidden=!g.dom;if(g.dom)runDom();else newRound();}
+function start(g){S.game=g;S.score=0;S.last=null;$("home").hidden=true;$("play").hidden=false;$("hint").textContent=g.h;stars();board.style.display=g.dom?"none":"block";area.hidden=!g.dom;if(g.dom)runDom();else newRound();}
 function home(){$("play").hidden=true;$("home").hidden=false;
   $("langs").innerHTML="";Object.keys(LANGS).forEach(function(k){
     var b=document.createElement("button");b.className="lang"+(k===S.lang?" on":"");b.textContent=LANGS[k].n;
