@@ -99,11 +99,10 @@ var LANGS={
  ar:{n:"العربية",d:"٠١٢٣٤٥٦٧٨٩",sp:"ar-SA",L:"ابتثجحخدذرزسشصضطظعغفقكلمنهوي"},
  num:{n:"123",d:"0123456789",sp:"en-US",L:"0123456789"}
 };
-var WORDS={
- en:[["🍎","A","apple"],["⚽","B","ball"],["🐱","C","cat"],["🐶","D","dog"],["🥚","E","egg"],["🐟","F","fish"],["🐐","G","goat"],["🎩","H","hat"],["🍦","I","ice cream"],["🦁","L","lion"],["🐒","M","monkey"],["🍊","O","orange"],["🐧","P","penguin"],["🌈","R","rainbow"],["☀️","S","sun"],["🐢","T","turtle"],["☂️","U","umbrella"],["🐳","W","whale"],["🦓","Z","zebra"]],
- bn:[["🥭","আ","আম"],["🐟","ই","ইলিশ"],["🦅","ঈ","ঈগল"],["🐪","উ","উট"],["🍌","ক","কলা"],["🐇","খ","খরগোশ"],["🐄","গ","গরু"],["🏠","ঘ","ঘর"],["🌙","চ","চাঁদ"],["☂️","ছ","ছাতা"],["🚢","জ","জাহাজ"],["🍅","ট","টমেটো"],["🥚","ড","ডিম"],["⭐","ত","তারা"],["⛵","ন","নৌকা"],["🐦","প","পাখি"],["🌸","ফ","ফুল"],["📖","ব","বই"],["🐠","ম","মাছ"],["🐍","স","সাপ"],["🐘","হ","হাতি"]],
- ar:[["🦁","أ","أسد"],["🦆","ب","بطة"],["🍎","ت","تفاحة"],["🦊","ث","ثعلب"],["🐪","ج","جمل"],["🐴","ح","حصان"],["🐑","خ","خروف"],["🐔","د","دجاجة"],["🦒","ز","زرافة"],["🐟","س","سمكة"],["☀️","ش","شمس"],["🌙","ق","قمر"],["🐶","ك","كلب"],["🍋","ل","ليمون"],["🍌","م","موز"],["⭐","ن","نجمة"],["🌹","و","وردة"],["🐘","ف","فيل"],["🍇","ع","عنب"]]
-};
+function parseW(str){var o={};str.split(";").forEach(function(seg){var i=seg.indexOf(":"),k=seg.slice(0,i);o[k]=seg.slice(i+1).split(",").map(function(it){var j=it.indexOf(" ");return[it.slice(0,j),k,it.slice(j+1)];});});return o;}
+var WL={en:parseW("A:🍎 apple,🐜 ant,✈️ airplane;B:⚽ ball,🍌 banana,🐻 bear,🦋 butterfly;C:🐱 cat,🚗 car,🥕 carrot,🐄 cow;D:🐶 dog,🦆 duck,🥁 drum,🐬 dolphin;E:🥚 egg,🐘 elephant,👁️ eye;F:🐟 fish,🐸 frog,🌸 flower,🔥 fire;G:🐐 goat,🍇 grapes,🎸 guitar,🦒 giraffe;H:🎩 hat,🐴 horse,🏠 house,❤️ heart;I:🍦 ice cream,🧊 ice;J:🧃 juice,🃏 joker;K:🪁 kite,🔑 key,🦘 kangaroo;L:🦁 lion,🍋 lemon,🍃 leaf,🦎 lizard;M:🐒 monkey,🌙 moon,🐭 mouse,🥭 mango;N:👃 nose,🥜 nuts,📰 newspaper;O:🍊 orange,🐙 octopus,🦉 owl,🧅 onion;P:🐧 penguin,🍍 pineapple,🐷 pig,🍕 pizza;Q:❓ question;R:🌈 rainbow,🐰 rabbit,🚀 rocket,🌹 rose;S:☀️ sun,🐍 snake,⭐ star,🍓 strawberry;T:🐢 turtle,🌳 tree,🍅 tomato,🐯 tiger;U:☂️ umbrella,🦄 unicorn;V:🎻 violin,🚐 van,🌋 volcano;W:🐳 whale,🍉 watermelon,⌚ watch,🐺 wolf;Y:🟡 yellow,🧶 yarn,🪀 yo-yo;Z:🦓 zebra,🧟 zombie"),
+ bn:parseW("আ:🥭 আম,🍍 আনারস,🍎 আপেল;ই:🐟 ইলিশ,🐭 ইঁদুর,🧱 ইট;ঈ:🦅 ঈগল;উ:🐪 উট,🎁 উপহার;এ:✈️ এরোপ্লেন,1️⃣ এক;ও:💊 ওষুধ;ক:🍌 কলা,🐢 কচ্ছপ,🖊️ কলম;খ:🐇 খরগোশ,📓 খাতা,🧸 খেলনা;গ:🐄 গরু,🌳 গাছ,🚗 গাড়ি;ঘ:🏠 ঘর,⏰ ঘড়ি,🐴 ঘোড়া;চ:🌙 চাঁদ,👓 চশমা,🥄 চামচ,🦐 চিংড়ি;ছ:☂️ ছাতা,🐐 ছাগল,🖼️ ছবি;জ:🚢 জাহাজ,👟 জুতা,💧 জল;ঝ:🧺 ঝুড়ি,🐚 ঝিনুক;ট:🍅 টমেটো,📞 টেলিফোন,🦜 টিয়া;ড:🥚 ডিম,🐬 ডলফিন,🧑‍⚕️ ডাক্তার;ঢ:🥁 ঢাক;ত:⭐ তারা,🍉 তরমুজ,🔒 তালা;থ:🍽️ থালা;দ:🚪 দরজা,🦷 দাঁত;ধ:🌾 ধান;ন:⛵ নৌকা,👃 নাক,🥥 নারকেল;প:🐦 পাখি,🎹 পিয়ানো,✏️ পেন্সিল;ফ:🌸 ফুল,🍇 ফল,⚽ ফুটবল;ব:📖 বই,🐯 বাঘ,🐱 বিড়াল;ভ:🌽 ভুট্টা,🍚 ভাত;ম:🐠 মাছ,🐔 মুরগি,☁️ মেঘ;র:🚀 রকেট,🎨 রং,🚂 রেলগাড়ি;ল:🔴 লাল,🍋 লেবু;শ:🦊 শিয়াল,🥒 শসা;স:🐍 সাপ,☀️ সূর্য,🦁 সিংহ;হ:🐘 হাতি,🦌 হরিণ,🦆 হাঁস"),
+ ar:parseW("ا:🦁 أسد,🐰 أرنب,🍍 أناناس;ب:🦆 بطة,🐄 بقرة,🏠 بيت,🍉 بطيخ;ت:🍎 تفاحة,👑 تاج,🐊 تمساح;ث:🦊 ثعلب,❄️ ثلج,🧄 ثوم;ج:🐪 جمل,🥕 جزر,🔔 جرس,⛰️ جبل;ح:🐴 حصان,🐳 حوت,👟 حذاء,🐌 حلزون;خ:🐑 خروف,🥒 خيار,💍 خاتم,🍞 خبز;د:🐔 دجاجة,🐻 دب,🚲 دراجة;ذ:🌽 ذرة,🐺 ذئب;ر:✉️ رسالة,📻 راديو;ز:🦒 زرافة,🌸 زهرة;س:🐟 سمكة,🚗 سيارة,⏰ ساعة,🐢 سلحفاة;ش:☀️ شمس,🌳 شجرة,🕯️ شمعة;ص:🚀 صاروخ,🧼 صابون,🦅 صقر;ض:🐸 ضفدع,🦷 ضرس;ط:✈️ طائرة,🥁 طبل,🦚 طاووس;ظ:🦌 ظبي,💅 ظفر;ع:🍇 عنب,🐦 عصفور,🍯 عسل;غ:☁️ غيمة,🦍 غوريلا;ف:🐘 فيل,🦋 فراشة,🐭 فأر,🍓 فراولة;ق:🌙 قمر,🐱 قطة,❤️ قلب,🖊️ قلم,🐒 قرد;ك:🐶 كلب,⚽ كرة,📖 كتاب,🪑 كرسي;ل:🍋 ليمون,🧸 لعبة,👅 لسان;م:🍌 موز,🔑 مفتاح,☂️ مظلة;ن:⭐ نجمة,🐝 نحلة,👓 نظارة,🐅 نمر;ه:🎁 هدية,📱 هاتف;و:🌹 وردة,👦 ولد;ي:✋ يد,🕊️ يمامة,⛵ يخت")};
 var S={lang:"en",game:null,score:0,locked:false,mistake:false,last:null,round:null};
 try{var sv=localStorage.getItem("pl-lang");if(sv&&LANGS[sv])S.lang=sv;}catch(e){}
 var $=function(i){return document.getElementById(i)};
@@ -145,7 +144,7 @@ var GAMES=[
   var ls=Array.from(LANGS[L].L),a=pick(ls.filter(function(x){return x!==S.last}),1)[0];S.last=a;
   return R_(function(g){txt(g,0,0,a,60)},T(a),pick(ls.filter(function(x){return x!==a}),5).map(T),a);}},
 {id:"sounds",i:"🔊",n:"Letter sounds",l:1,h:"Which letter does the picture start with?",mk:function(L){
-  var w=pick(WORDS[L].filter(function(x){return x[1]!==S.last}),1)[0];S.last=w[1];
+  var lt=pick(Object.keys(WL[L]).filter(function(x){return x!==S.last}),1)[0];S.last=lt;var w=pick(WL[L][lt],1)[0];
   var ls=Array.from(LANGS[L].L);
   return R_(function(g){txt(g,0,0,w[0],54,"emo")},T(w[1]),pick(ls.filter(function(x){return x!==w[1]}),5).map(T),w[2]);}},
 {id:"shapes",i:"🔷",n:"Match shapes",h:"Find the same shape or color.",mk:function(){
