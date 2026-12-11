@@ -86,7 +86,7 @@ image{pointer-events:none}
   <h1>Play and learn</h1>
   <div id="langs"></div>
   <div id="tiles"></div>
-  <div id="ver" style="opacity:.5;font-size:14px;margin-top:14px">Version 6</div>
+  <div id="ver" style="opacity:.5;font-size:14px;margin-top:14px">Version 7</div>
 </main>
 <main id="play" hidden>
   <div id="bar"><button id="back" aria-label="Back to games">‹ Games</button><div id="stars" aria-live="polite"></div></div>
@@ -148,6 +148,9 @@ function say(t,l){try{if(!window.speechSynthesis||!t)return;var u=new SpeechSynt
   u.rate=.65;u.pitch=1.05;speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
 
 var SH=["🔴","🔵","🟢","🟡","🟠","🟣","⭐","❤️","🔺","🟦","🔶","🟥"];
+var SHN={en:["red circle","blue circle","green circle","yellow circle","orange circle","purple circle","star","heart","red triangle","blue square","orange diamond","red square"],
+ bn:["লাল বৃত্ত","নীল বৃত্ত","সবুজ বৃত্ত","হলুদ বৃত্ত","কমলা বৃত্ত","বেগুনি বৃত্ত","তারা","হার্ট","লাল ত্রিভুজ","নীল বর্গ","কমলা রম্বস","লাল বর্গ"],
+ ar:["دائرة حمراء","دائرة زرقاء","دائرة خضراء","دائرة صفراء","دائرة برتقالية","دائرة بنفسجية","نجمة","قلب","مثلث أحمر","مربع أزرق","معين برتقالي","مربع أحمر"]};
 var PIC=["🍎","🐥","🚗","🌟","🐟","🎈"];
 var ALL=["🍎","🐱","🐶","🚗","🐟","🎈","🍌","🐘","⚽","🌸","🐥","🐢","🔴","🔵","🟢","🟡","⭐","❤️"];
 var GAMES=[
@@ -166,9 +169,11 @@ var GAMES=[
   var lt=pick(Object.keys(WL[L]).filter(function(x){return x!==S.last}),1)[0];S.last=lt;var w=pick(WL[L][lt],1)[0];
   var ls=Array.from(LANGS[L].L);
   var r=R_(function(g){txt(g,0,0,w[0],54,"emo")},T(w[1]),pick(ls.filter(function(x){return x!==w[1]}),5).map(T),w[2]);r.n=L==="en"?w[2].charAt(0).toUpperCase()+w[2].slice(1):w[2];return r;}},
-{id:"shapes",i:"🔷",n:"Match shapes",h:"Find the same shape or color.",mk:function(){
+{id:"shapes",i:"🔷",n:"Match shapes",h:"Find the same shape or color. Listen to its name.",mk:function(L){
   var a=pick(SH.filter(function(x){return x!==S.last}),1)[0];S.last=a;
-  return R_(function(g){txt(g,0,0,a,54,"emo")},T(a),pick(SH.filter(function(x){return x!==a}),5).map(T),"");}},
+  var nm=SHN[L==="num"?"en":L][SH.indexOf(a)];
+  var r=R_(function(g){txt(g,0,0,a,54,"emo")},T(a),pick(SH.filter(function(x){return x!==a}),5).map(T),nm);
+  r.n=L==="en"||L==="num"?nm.charAt(0).toUpperCase()+nm.slice(1):nm;return r;}},
 {id:"more",i:"⚖️",n:"More or fewer",h:"▲ means tap the group with more. ▼ means fewer.",mk:function(){
   var more=Math.random()<.5,ns=pick(rng(1,9),6),a=more?Math.max.apply(null,ns):Math.min.apply(null,ns),e=pick(["🍓","🐥","🎈","⭐"],1)[0];
   var items=ns.map(function(n){return{n:n,f:function(g,x,y){grid(g,x,y,n,3,emoMk(e))}}});
