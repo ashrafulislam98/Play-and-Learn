@@ -45,6 +45,25 @@ text.acc{fill:var(--dot)}
 @keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
 @keyframes pop{50%{transform:scale(1.08)}}
 @media (prefers-reduced-motion:reduce){.cell.bad,.cell.good{animation:none}}
+#area{width:min(100vw,640px);display:flex;flex-direction:column;align-items:center;gap:10px;padding:8px 0}
+#area.lk{pointer-events:none}
+.big{font-size:clamp(70px,24vw,120px);font-weight:600;color:var(--num);line-height:1.1;min-height:1.1em}
+.say,.bl,.mc,.oc,.it{font-family:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.say{border:2px solid var(--line);background:var(--hex);border-radius:999px;font-size:26px;padding:4px 18px}
+.row{display:flex;flex-wrap:wrap;gap:30px 14px;justify-content:center;padding:6px 8px 40px}
+.bl{width:clamp(70px,22vw,108px);aspect-ratio:.82;border:0;border-radius:50% 50% 48% 48%;color:#fff;font-size:clamp(28px,9vw,44px);font-weight:600;position:relative;animation:fl 3s ease-in-out infinite;padding:0}
+.bl::after{content:"";position:absolute;left:50%;top:100%;width:2px;height:26px;background:var(--line)}
+.bl.pop{animation:pp .3s forwards}.bl.bad{filter:grayscale(1);opacity:.45;pointer-events:none}
+@keyframes fl{50%{transform:translateY(-12px)}}@keyframes pp{to{transform:scale(1.6);opacity:0}}
+.mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;width:min(94vw,460px)}
+.mc{aspect-ratio:1;border:2px solid var(--line);background:var(--num);border-radius:14px;font-size:clamp(30px,11vw,56px);color:#fff;padding:0}
+.mc.up,.mc.done{background:var(--hex)}.mc.done{border-color:var(--good);border-width:4px}
+.ogrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:min(86vw,380px);margin-top:10px}
+.oc{aspect-ratio:1;border:2px solid var(--line);background:var(--hex);border-radius:20px;font-size:clamp(56px,20vw,96px);padding:0}
+.oc.ok{background:var(--good)}.oc.no{background:var(--bad);pointer-events:none}
+.it{position:relative;border:2px solid var(--line);background:var(--hex);border-radius:16px;width:clamp(58px,17vw,84px);aspect-ratio:1;font-size:clamp(30px,10vw,48px);padding:0}
+.it.cnt{background:var(--good);pointer-events:none}
+.bd{position:absolute;right:-6px;top:-8px;background:var(--num);color:#fff;border-radius:999px;font-family:inherit;font-size:16px;font-weight:600;font-style:normal;line-height:1;min-width:24px;padding:4px 6px}
 </style>
 </head>
 <body>
@@ -56,6 +75,7 @@ text.acc{fill:var(--dot)}
 <main id="play" hidden>
   <div id="bar"><button id="back" aria-label="Back to games">‹ Games</button><div id="stars" aria-live="polite"></div></div>
   <svg id="board" viewBox="-166 -160 332 320" role="group" aria-label="Answer board"></svg>
+  <div id="area" hidden></div>
   <div id="hint"></div>
 </main>
 <script>
@@ -75,7 +95,7 @@ var WORDS={
 var S={lang:"en",game:null,score:0,locked:false,mistake:false,last:null,round:null};
 try{var sv=localStorage.getItem("pl-lang");if(sv&&LANGS[sv])S.lang=sv;}catch(e){}
 var $=function(i){return document.getElementById(i)};
-var board=$("board");
+var board=$("board"),area=$("area");
 
 function pick(a,n,w){var o=[],l=a.slice();while(o.length<n&&l.length){var t=0;l.forEach(function(x){t+=w?w(x):1});var r=Math.random()*t,i=0;for(;i<l.length-1;i++){r-=w?w(l[i]):1;if(r<0)break;}o.push(l.splice(i,1)[0]);}return o;}
 function rng(a,b){var o=[];for(var i=a;i<=b;i++)o.push(i);return o;}
@@ -99,6 +119,7 @@ function say(t,l){try{if(!window.speechSynthesis||!t)return;var u=new SpeechSynt
 
 var SH=["🔴","🔵","🟢","🟡","🟠","🟣","⭐","❤️","🔺","🟦","🔶","🟥"];
 var PIC=["🍎","🐥","🚗","🌟","🐟","🎈"];
+var ALL=["🍎","🐱","🐶","🚗","🐟","🎈","🍌","🐘","⚽","🌸","🐥","🐢","🔴","🔵","🟢","🟡","⭐","❤️"];
 var GAMES=[
 {id:"dots",i:"🔴",n:"Count dots",h:"Count the dots, then tap the number.",mk:function(L){
   var a=pick(rng(1,20).filter(function(n){return n!==S.last}),1,wN)[0];S.last=a;
@@ -130,9 +151,48 @@ var GAMES=[
   return R_(function(g){seq.slice(0,4).forEach(function(s,i){txt(g,(i-2)*19,0,s,16,"emo")});txt(g,38,0,"❓",16,"emo");},T(a),ds.map(T),"");}},
 {id:"missing",i:"🔢",n:"Missing number",h:"Which number is hiding?",mk:function(L){
   var s=pick(rng(1,10),1)[0],h=pick([0,1,2],1)[0],a=s+h,ds=pick(rng(1,12).filter(function(n){return n!==a}),5);
-  return R_(function(g){rng(0,2).forEach(function(i){txt(g,(i-1)*34,0,i===h?"?":num(s+i,L),26,i===h?"acc":"")})},T(num(a,L)),ds.map(function(n){return T(num(n,L))}),num(a,L));}}
+  return R_(function(g){rng(0,2).forEach(function(i){txt(g,(i-1)*34,0,i===h?"?":num(s+i,L),26,i===h?"acc":"")})},T(num(a,L)),ds.map(function(n){return T(num(n,L))}),num(a,L));}},
+{id:"balloon",i:"🎈",n:"Pop the balloon",dom:1,h:"Listen, then pop the balloon that matches the big symbol.",run:function(L,a){
+  var pool=rng(1,10).map(function(n){return num(n,L)});
+  if(L!=="num")pool=pool.concat(Array.from(LANGS[L].L));
+  var t=pick(pool.filter(function(x){return x!==S.last}),1)[0];S.last=t;
+  var ops=shuffle([t].concat(pick(pool.filter(function(x){return x!==t}),4)));
+  dom(a,"div","big",t);
+  var sp=dom(a,"button","say","🔊");sp.onclick=function(){say(t,LANGS[S.lang].sp)};
+  var row=dom(a,"div","row"),cols=["#e5383b","#2f80ed","#2fbf5b","#d99a00","#9b51e0","#f26a21"];
+  ops.forEach(function(o,i){var b=dom(row,"button","bl",o);b.style.background=cols[i];b.style.animationDelay=(i*.4)+"s";
+    b.onclick=function(){if(o===t){b.classList.add("pop");won();}else{b.classList.add("bad");missed();}};});
+  say(t,LANGS[L].sp);
+}},
+{id:"memory",i:"🃏",n:"Memory cards",dom:1,h:"Turn two cards and find the matching pairs.",run:function(L,a){
+  var f=pick(ALL,6),deck=shuffle(f.concat(f)),first=null,busy=false,left=6,g=dom(a,"div","mgrid");
+  deck.forEach(function(e){var c=dom(g,"button","mc","❓");c.onclick=function(){
+    if(busy||c.classList.contains("up"))return;
+    c.classList.add("up");c.textContent=e;beep(500,.08);
+    if(!first){first=c;first.e=e;return;}
+    if(first.e===e){first.classList.add("done");c.classList.add("done");first=null;beep(880,.12);if(--left===0)won();}
+    else{busy=true;var p=first;first=null;setTimeout(function(){p.classList.remove("up");p.textContent="❓";c.classList.remove("up");c.textContent="❓";busy=false;},900);}
+  };});
+}},
+{id:"odd",i:"🧩",n:"Odd one out",dom:1,h:"Tap the one that is different.",run:function(L,a){
+  var p=pick(ALL,2),A=p[0],B=p[1],k=Math.floor(Math.random()*4),g=dom(a,"div","ogrid");
+  for(var i=0;i<4;i++)(function(i){var c=dom(g,"button","oc",i===k?B:A);
+    c.onclick=function(){if(i===k){c.classList.add("ok");won();}else{c.classList.add("no");missed();}};})(i);
+}},
+{id:"tapcount",i:"👆",n:"Tap and count",dom:1,h:"Tap each picture one by one and count.",run:function(L,a){
+  var n=pick(rng(1,10).filter(function(x){return x!==S.last}),1)[0];S.last=n;
+  var e=pick(PIC,1)[0],c=0,big=dom(a,"div","big",num(0,L)),row=dom(a,"div","row");
+  for(var i=0;i<n;i++){var b=dom(row,"button","it",e);b.onclick=(function(b){return function(){
+    c++;b.classList.add("cnt");dom(b,"i","bd",num(c,L));big.textContent=num(c,L);beep(520+c*30,.1);
+    if(c===n)won();else say(num(c,L),LANGS[S.lang].sp);};})(b);}
+}}
 ];
 
+function dom(p,t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;p.appendChild(e);return e;}
+function runDom(){S.mistake=false;area.classList.remove("lk");area.innerHTML="";S.game.run(S.lang,area);}
+function won(){if(!S.mistake)S.score++;stars();area.classList.add("lk");beep(660,.15);setTimeout(function(){beep(880,.2)},140);
+  setTimeout(function(){if(!$("play").hidden)runDom();},1500);}
+function missed(){S.mistake=true;S.score=0;stars();beep(220,.25);}
 function stars(){$("stars").textContent="⭐".repeat(Math.min(S.score,10))+(S.score>10?" ×"+S.score:"");}
 function newRound(){
   S.locked=false;S.mistake=false;board.classList.remove("locked");
@@ -156,7 +216,7 @@ function choose(g,i){
     if(!S.mistake)S.score++;stars();setTimeout(newRound,1500);
   }else{g.classList.add("bad");beep(220,.25);S.mistake=true;S.score=0;stars();}
 }
-function start(g){S.game=g;S.score=0;S.last=null;$("home").hidden=true;$("play").hidden=false;$("hint").textContent=g.h;stars();newRound();}
+function start(g){S.game=g;S.score=0;S.last=null;$("home").hidden=true;$("play").hidden=false;$("hint").textContent=g.h;stars();board.hidden=!!g.dom;area.hidden=!g.dom;if(g.dom)runDom();else newRound();}
 function home(){$("play").hidden=true;$("home").hidden=false;
   $("langs").innerHTML="";Object.keys(LANGS).forEach(function(k){
     var b=document.createElement("button");b.className="lang"+(k===S.lang?" on":"");b.textContent=LANGS[k].n;
