@@ -64,6 +64,18 @@ text.acc{fill:var(--dot)}
 .it{position:relative;border:2px solid var(--line);background:var(--hex);border-radius:16px;width:clamp(58px,17vw,84px);aspect-ratio:1;font-size:clamp(30px,10vw,48px);padding:0}
 .it.cnt{background:var(--good);pointer-events:none}
 .bd{position:absolute;right:-6px;top:-8px;background:var(--num);color:#fff;border-radius:999px;font-family:inherit;font-size:16px;font-weight:600;font-style:normal;line-height:1;min-width:24px;padding:4px 6px}
+.orow{display:flex;gap:14px;justify-content:center;margin-top:10px}.orow .oc{width:clamp(80px,26vw,120px)}
+.sz,.nb{font-family:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.sz{background:var(--hex);border:2px solid var(--line);border-radius:18px;padding:6px 10px;line-height:1.1}
+.sz.ok{background:var(--good)}.sz.no{background:var(--bad);pointer-events:none}
+.nb{border:2px solid var(--line);background:var(--hex);border-radius:50%;width:clamp(70px,22vw,96px);aspect-ratio:1;font-size:clamp(32px,10vw,46px);font-weight:600;color:var(--num);padding:0}
+.nb.done{background:var(--good);color:#fff;pointer-events:none}.nb.bad{background:var(--bad);color:#fff}
+.shd{background:#d9d9e0;border-radius:24px;padding:8px 28px;font-size:clamp(80px,26vw,120px);line-height:1.2}
+.shd span{filter:brightness(0);opacity:.75}.shd.rev span{filter:none;opacity:1}
+.eq{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;width:min(94vw,500px)}
+.grp{font-size:clamp(28px,8vw,40px);background:var(--hex);border:2px solid var(--line);border-radius:14px;padding:6px 10px;max-width:40vw;word-break:break-all}
+.op{font-size:clamp(36px,10vw,50px);font-weight:600;color:var(--num)}
+.pair{font-size:clamp(60px,20vw,100px);line-height:1.2;letter-spacing:.15em}
 </style>
 </head>
 <body>
@@ -185,6 +197,44 @@ var GAMES=[
   for(var i=0;i<n;i++){var b=dom(row,"button","it",e);b.onclick=(function(b){return function(){
     c++;b.classList.add("cnt");dom(b,"i","bd",num(c,L));big.textContent=num(c,L);beep(520+c*30,.1);
     if(c===n)won();else say(num(c,L),LANGS[S.lang].sp);};})(b);}
+}},
+{id:"size",i:"📏",n:"Big or small",dom:1,h:"🐘 means tap the biggest. 🐜 means tap the smallest.",run:function(L,a){
+  var e=pick(ALL,1)[0],big=Math.random()<.5,sz=pick([40,58,78,100,124],3),t=big?Math.max.apply(null,sz):Math.min.apply(null,sz);
+  dom(a,"div","big",big?"🐘":"🐜");var row=dom(a,"div","row");
+  shuffle(sz).forEach(function(x){var b=dom(row,"button","sz",e);b.style.fontSize=x+"px";
+    b.onclick=function(){if(x===t){b.classList.add("ok");won();}else{b.classList.add("no");missed();}};});
+}},
+{id:"order",i:"🔟",n:"Number order",dom:1,h:"Tap the numbers in order, smallest first.",run:function(L,a){
+  var n=pick([3,4,5],1)[0],s0=pick(rng(1,10-n+1),1)[0],nx=s0,hd=dom(a,"div","big","👇"),row=dom(a,"div","row");
+  shuffle(rng(s0,s0+n-1)).forEach(function(v){var b=dom(row,"button","nb",num(v,L));
+    b.onclick=function(){if(v===nx){b.classList.add("done");hd.textContent=rng(s0,v).map(function(k){return num(k,L)}).join(" ");hd.style.fontSize="56px";
+        say(num(v,L),LANGS[S.lang].sp);nx++;if(nx>s0+n-1)won();}
+      else{b.classList.add("bad");missed();setTimeout(function(){b.classList.remove("bad")},500);}};});
+}},
+{id:"shadow",i:"🕶️",n:"Shadow match",dom:1,h:"Which picture makes this shadow?",run:function(L,a){
+  var p=pick(["🐱","🐶","🐘","🐢","🐥","🐟","🍎","🍌","🚗","🌸"],3),t=p[0],sh=dom(a,"div","shd");dom(sh,"span",null,t);
+  var row=dom(a,"div","orow");
+  shuffle(p).forEach(function(x){var b=dom(row,"button","oc",x);
+    b.onclick=function(){if(x===t){b.classList.add("ok");sh.classList.add("rev");won();}else{b.classList.add("no");missed();}};});
+}},
+{id:"bignum",i:"🆚",n:"Bigger number",dom:1,h:"🐘 means tap the bigger number. 🐜 means the smaller.",run:function(L,a){
+  var big=Math.random()<.5,p=pick(rng(1,20),2,wN),t=big?Math.max(p[0],p[1]):Math.min(p[0],p[1]);
+  dom(a,"div","big",big?"🐘":"🐜");var row=dom(a,"div","orow");
+  p.forEach(function(x){var b=dom(row,"button","oc",num(x,L));
+    b.onclick=function(){if(x===t){b.classList.add("ok");say(num(x,L),LANGS[S.lang].sp);won();}else{b.classList.add("no");missed();}};});
+}},
+{id:"add",i:"➕",n:"Adding",dom:1,h:"Count both groups together and tap the total.",run:function(L,a){
+  var x=pick(rng(1,5),1)[0],y=pick(rng(1,5),1)[0],e=pick(PIC,1)[0],t=x+y;
+  var q=dom(a,"div","eq");dom(q,"span","grp",e.repeat(x));dom(q,"span","op","+");dom(q,"span","grp",e.repeat(y));dom(q,"span","op","=");dom(q,"span","op","?");
+  var row=dom(a,"div","orow");
+  shuffle([t].concat(pick(rng(1,10).filter(function(n){return n!==t}),2))).forEach(function(v){var b=dom(row,"button","oc",num(v,L));
+    b.onclick=function(){if(v===t){b.classList.add("ok");say(num(v,L),LANGS[S.lang].sp);won();}else{b.classList.add("no");missed();}};});
+}},
+{id:"same",i:"👀",n:"Same or different",dom:1,h:"Are the two pictures the same? Tap ✅ for same or ❌ for different.",run:function(L,a){
+  var same=Math.random()<.5,p=pick(ALL,2);dom(a,"div","pair",p[0]+(same?p[0]:p[1]));
+  var row=dom(a,"div","orow");
+  [["✅",true],["❌",false]].forEach(function(o){var b=dom(row,"button","oc",o[0]);
+    b.onclick=function(){if(o[1]===same){b.classList.add("ok");won();}else{b.classList.add("no");missed();}};});
 }}
 ];
 
